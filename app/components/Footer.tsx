@@ -1,4 +1,3 @@
-
 import Link from "next/link";
 import Image from "next/image";
 import {
@@ -6,13 +5,13 @@ import {
   Mail,
   MapPin,
   ArrowUpRight,
-
+  MessageCircle,
 } from "lucide-react";
 import { services } from "../data/services";
 
 const quickLinks = [
   { name: "Home", href: "/" },
-  { name: "About Us", href: "/about-us" },
+  { name: "About Us", href: "/about" },
   { name: "Solutions", href: "/solutions" },
   { name: "Industries", href: "/industries" },
   { name: "Procurement", href: "/procurement" },
@@ -24,7 +23,7 @@ export default function Footer() {
   return (
     <footer className="overflow-hidden bg-[#0B1D38] text-white">
 
-      {/* CTA */}
+      {/* CTA SECTION */}
       <section className="border-b border-white/10">
         <div className="mx-auto flex max-w-[1440px] flex-col gap-6 px-5 py-12 sm:px-8 md:flex-row md:items-center md:justify-between lg:px-14 lg:py-16">
 
@@ -35,7 +34,9 @@ export default function Footer() {
 
             <h2 className="mt-3 text-3xl font-extrabold leading-tight sm:text-4xl lg:text-5xl">
               Build a Smarter
-              <span className="text-[#F07813]"> IT Infrastructure.</span>
+              <span className="text-[#F07813]">
+                {" "}IT Infrastructure.
+              </span>
             </h2>
 
             <p className="mt-4 max-w-xl text-sm leading-7 text-slate-300 sm:text-base">
@@ -46,9 +47,13 @@ export default function Footer() {
 
           <Link
             href="/contact"
-            className="inline-flex w-fit items-center gap-3 rounded-md bg-[#F07813] px-6 py-4 text-sm font-bold text-white transition hover:bg-white hover:text-[#102B59]"
+            className="group inline-flex w-fit items-center gap-3 rounded-md bg-[#142F60] px-6 py-4 text-sm font-bold text-white shadow-lg transition-all duration-300 hover:-translate-y-1 hover:bg-[#F07813]"
           >
-            Talk to an Expert <ArrowUpRight size={18} />
+            Talk to an Expert
+            <ArrowUpRight
+              size={18}
+              className="transition-transform duration-300 group-hover:translate-x-1"
+            />
           </Link>
 
         </div>
@@ -59,10 +64,13 @@ export default function Footer() {
 
         {/* BRAND */}
         <div>
-          <Link href="/" className="inline-block rounded-lg bg-white p-2">
+          <Link
+            href="/"
+            className="inline-block rounded-lg bg-white p-2"
+          >
             <Image
               src="/images/mithratechnet-logo.png"
-              alt="Mithratechnet"
+              alt="Mithratechnet - IT Solutions and Cybersecurity"
               width={270}
               height={85}
               className="h-12 w-auto object-contain"
@@ -75,21 +83,34 @@ export default function Footer() {
             network support.
           </p>
 
-       
+          <a
+            href="https://wa.me/919390627367"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="mt-6 inline-flex items-center gap-2 rounded-md bg-[#25D366]/10 px-4 py-3 text-sm font-semibold text-[#25D366] transition hover:bg-[#25D366] hover:text-white"
+          >
+            <MessageCircle size={18} />
+            Chat on WhatsApp
+          </a>
         </div>
 
         {/* QUICK LINKS */}
         <div>
-          <h3 className="mb-6 text-lg font-bold">Quick Links</h3>
+          <h3 className="mb-6 text-lg font-bold">
+            Quick Links
+          </h3>
 
           <ul className="space-y-3">
             {quickLinks.map((item) => (
               <li key={item.href}>
                 <Link
                   href={item.href}
-                  className="flex items-center gap-2 text-sm text-slate-300 transition hover:translate-x-1 hover:text-[#F07813]"
+                  className="group flex items-center gap-2 text-sm text-slate-300 transition hover:translate-x-1 hover:text-[#F07813]"
                 >
-                  <ArrowUpRight size={14} className="text-[#F07813]" />
+                  <ArrowUpRight
+                    size={14}
+                    className="text-[#F07813]"
+                  />
                   {item.name}
                 </Link>
               </li>
@@ -99,16 +120,21 @@ export default function Footer() {
 
         {/* SERVICES */}
         <div>
-          <h3 className="mb-6 text-lg font-bold">Our Services</h3>
+          <h3 className="mb-6 text-lg font-bold">
+            Our Services
+          </h3>
 
           <ul className="space-y-3">
             {services.map((service) => (
               <li key={service.slug}>
                 <Link
                   href={`/services/${service.slug}`}
-                  className="flex items-start gap-2 text-sm leading-6 text-slate-300 transition hover:text-[#F07813]"
+                  className="group flex items-start gap-2 text-sm leading-6 text-slate-300 transition hover:translate-x-1 hover:text-[#F07813]"
                 >
-                  <ArrowUpRight size={14} className="mt-1 shrink-0 text-[#F07813]" />
+                  <ArrowUpRight
+                    size={14}
+                    className="mt-1 shrink-0 text-[#F07813]"
+                  />
                   {service.title}
                 </Link>
               </li>
@@ -118,34 +144,60 @@ export default function Footer() {
 
         {/* CONTACT */}
         <div>
-          <h3 className="mb-6 text-lg font-bold">Get In Touch</h3>
+          <h3 className="mb-6 text-lg font-bold">
+            Get In Touch
+          </h3>
 
           <div className="space-y-6">
 
-            <a href="tel:+919390627367" className="flex items-start gap-3 group">
-              <Phone size={19} className="mt-1 shrink-0 text-[#F07813]" />
+            {/* PHONE */}
+            <a
+              href="tel:+919390627367"
+              className="group flex items-start gap-3"
+            >
+              <Phone
+                size={19}
+                className="mt-1 shrink-0 text-[#F07813]"
+              />
               <div>
-                <p className="mb-1 text-xs text-slate-400">Phone</p>
-                <p className="text-sm font-semibold group-hover:text-[#F07813]">
+                <p className="mb-1 text-xs text-slate-400">
+                  Phone
+                </p>
+                <p className="text-sm font-semibold transition group-hover:text-[#F07813]">
                   +91 9390627367
                 </p>
               </div>
             </a>
 
-            <a href="mailto:info@mithratechnet.com" className="flex items-start gap-3 group">
-              <Mail size={19} className="mt-1 shrink-0 text-[#F07813]" />
+            {/* EMAIL */}
+            <a
+              href="mailto:info@mithratechnet.com"
+              className="group flex items-start gap-3"
+            >
+              <Mail
+                size={19}
+                className="mt-1 shrink-0 text-[#F07813]"
+              />
               <div className="min-w-0">
-                <p className="mb-1 text-xs text-slate-400">Email</p>
-                <p className="break-all text-sm font-semibold group-hover:text-[#F07813]">
+                <p className="mb-1 text-xs text-slate-400">
+                  Email
+                </p>
+                <p className="break-all text-sm font-semibold transition group-hover:text-[#F07813]">
                   info@mithratechnet.com
                 </p>
               </div>
             </a>
 
+            {/* ADDRESS */}
             <div className="flex items-start gap-3">
-              <MapPin size={20} className="mt-1 shrink-0 text-[#F07813]" />
+              <MapPin
+                size={20}
+                className="mt-1 shrink-0 text-[#F07813]"
+              />
               <div>
-                <p className="mb-1 text-xs text-slate-400">Office Address</p>
+                <p className="mb-1 text-xs text-slate-400">
+                  Office Address
+                </p>
                 <p className="text-sm leading-7 text-slate-300">
                   Sai Pradeepika Residency, Plot 98, 99,
                   Flat 302, Sri Balaji Nagar Colony,
@@ -165,15 +217,22 @@ export default function Footer() {
         <div className="mx-auto flex max-w-[1440px] flex-col items-center justify-between gap-4 px-5 py-6 text-center sm:px-8 md:flex-row lg:px-14">
 
           <p className="text-xs leading-6 text-slate-400">
-            © {new Date().getFullYear()} Mithratechnet.com. All Rights Reserved.
+            © 2026 Mithratechnet.com. All Rights Reserved.
           </p>
 
           <div className="flex flex-wrap justify-center gap-5 text-xs text-slate-400">
-            <Link href="/privacy-policy" className="hover:text-[#F07813]">
+            <Link
+              href="/privacy-policy"
+              className="transition hover:text-[#F07813]"
+            >
               Privacy Policy
             </Link>
-            <Link href="/terms-and-conditions" className="hover:text-[#F07813]">
-              Terms & Conditions
+
+            <Link
+              href="/terms-and-conditions"
+              className="transition hover:text-[#F07813]"
+            >
+              Terms &amp; Conditions
             </Link>
           </div>
 
