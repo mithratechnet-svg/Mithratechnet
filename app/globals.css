@@ -24,3 +24,231 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+/* ==========================================
+   MITHRATECHNET HERO ANIMATIONS
+========================================== */
+
+/* Hero entrance */
+.hero-content {
+  animation: heroFadeUp 0.9s ease-out both;
+}
+
+.hero-visual {
+  animation: visualReveal 1.1s ease-out both;
+}
+
+/* Background glow */
+.hero-glow-one {
+  animation: glowFloat 9s ease-in-out infinite alternate;
+}
+
+.hero-glow-two {
+  animation: glowFloat 11s ease-in-out infinite alternate-reverse;
+}
+
+/* Heading gradient */
+.hero-gradient-text {
+  background: linear-gradient(100deg, #65bdf5 0%, #9ad7ff 45%, #65bdf5 100%);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: gradientMove 5s linear infinite;
+}
+
+/* Network orbit */
+.orbit-one {
+  animation: orbitRotate 24s linear infinite;
+}
+
+.orbit-two {
+  animation: orbitRotateReverse 30s linear infinite;
+}
+
+.orbit-three {
+  animation: orbitRotate 36s linear infinite;
+}
+
+/* Connection lines */
+.network-path {
+  animation: lineFlow 7s linear infinite;
+}
+
+/* Central network node */
+.central-node {
+  animation: nodeFloat 5s ease-in-out infinite;
+}
+
+.node-glow {
+  animation: nodeGlow 3s ease-in-out infinite alternate;
+}
+
+/* Floating technology labels */
+.floating-label {
+  animation: labelFloat 5s ease-in-out infinite;
+}
+
+.floating-label-2 {
+  animation-delay: 0.8s;
+}
+
+.floating-label-3 {
+  animation-delay: 1.5s;
+}
+
+.floating-label-4 {
+  animation-delay: 2.1s;
+}
+
+/* Floating status cards */
+.status-card {
+  animation: cardFloat 6s ease-in-out infinite;
+}
+
+/* KEYFRAMES */
+
+@keyframes heroFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes visualReveal {
+  from {
+    opacity: 0;
+    transform: translateX(35px) scale(0.96);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0) scale(1);
+  }
+}
+
+@keyframes glowFloat {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+
+  to {
+    transform: translate3d(-25px, 20px, 0);
+  }
+}
+
+@keyframes gradientMove {
+  to {
+    background-position: 200% center;
+  }
+}
+
+@keyframes orbitRotate {
+  from {
+    transform: translate(-50%, -50%) rotate(0deg);
+  }
+
+  to {
+    transform: translate(-50%, -50%) rotate(360deg);
+  }
+}
+
+@keyframes orbitRotateReverse {
+  from {
+    transform: translate(-50%, -50%) rotate(360deg);
+  }
+
+  to {
+    transform: translate(-50%, -50%) rotate(0deg);
+  }
+}
+
+@keyframes lineFlow {
+  to {
+    stroke-dashoffset: -120;
+  }
+}
+
+@keyframes nodeFloat {
+  0%,
+  100% {
+    transform: translate(-50%, -50%) translateY(0);
+  }
+
+  50% {
+    transform: translate(-50%, -50%) translateY(-9px);
+  }
+}
+
+@keyframes nodeGlow {
+  from {
+    box-shadow: 0 0 25px rgba(35, 155, 235, 0.15);
+  }
+
+  to {
+    box-shadow: 0 0 65px rgba(35, 155, 235, 0.35);
+  }
+}
+
+@keyframes labelFloat {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+@keyframes cardFloat {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-5px);
+  }
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 640px) {
+  .network-stage {
+    max-width: 440px;
+    margin-inline: auto;
+  }
+
+  .floating-label {
+    padding: 8px 9px;
+  }
+
+  .floating-label svg {
+    width: 14px;
+    height: 14px;
+  }
+}
+
+/* REDUCED MOTION ACCESSIBILITY */
+@media (prefers-reduced-motion: reduce) {
+  .hero-content,
+  .hero-visual,
+  .hero-glow-one,
+  .hero-glow-two,
+  .hero-gradient-text,
+  .orbit-one,
+  .orbit-two,
+  .orbit-three,
+  .network-path,
+  .central-node,
+  .node-glow,
+  .floating-label,
+  .status-card {
+    animation: none !important;
+  }
+}
