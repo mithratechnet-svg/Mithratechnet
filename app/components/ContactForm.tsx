@@ -1,3 +1,4 @@
+
 "use client";
 
 import { FormEvent, useRef, useState } from "react";
@@ -46,6 +47,17 @@ export default function ContactForm() {
     }
 
     try {
+      // Generate submission time only when the user submits.
+      const timeField = formRef.current.querySelector<HTMLInputElement>(
+        'input[name="time"]'
+      );
+
+      if (timeField) {
+        timeField.value = new Date().toLocaleString("en-IN", {
+          timeZone: "Asia/Kolkata",
+        });
+      }
+
       await emailjs.sendForm(
         serviceId,
         templateId,
@@ -60,6 +72,7 @@ export default function ContactForm() {
       formRef.current.reset();
     } catch (err) {
       console.error("EmailJS submission error:", err);
+
       setError(
         "Sorry, we could not send your enquiry. Please try again or contact us by phone or email."
       );
@@ -198,13 +211,11 @@ export default function ContactForm() {
         />
       </div>
 
+      {/* Submission time is populated during form submission */}
       <input
         type="hidden"
         name="time"
-        value={new Date().toLocaleString("en-IN", {
-          timeZone: "Asia/Kolkata",
-        })}
-        readOnly
+        defaultValue=""
       />
 
       {success && (
@@ -233,11 +244,13 @@ export default function ContactForm() {
       >
         {loading ? (
           <>
-            Sending Enquiry <Loader2 size={18} className="animate-spin" />
+            Sending Enquiry
+            <Loader2 size={18} className="animate-spin" />
           </>
         ) : (
           <>
-            Submit Enquiry <ArrowRight size={18} />
+            Submit Enquiry
+            <ArrowRight size={18} />
           </>
         )}
       </button>
