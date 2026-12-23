@@ -1,4 +1,3 @@
-
 import type { Metadata } from "next";
 import Link from "next/link";
 import {
@@ -11,6 +10,7 @@ import {
   ShieldCheck,
   Headphones,
 } from "lucide-react";
+import ContactForm from "../components/ContactForm";
 
 export const metadata: Metadata = {
   title: "Contact Mithratechnet | IT Solutions & Cybersecurity Hyderabad",
@@ -42,8 +42,8 @@ const contactDetails = [
   {
     icon: Phone,
     title: "Call Us",
-    value: "+91 9059120655 ",
-    href: "tel:+919059120655 ",
+    value: "+91 9390627367",
+    href: "tel:+919390627367",
     description: "Speak with our team about your IT requirements.",
   },
   {
@@ -62,21 +62,8 @@ const contactDetails = [
   },
 ];
 
-const services = [
-  "Infrastructure Consulting",
-  "Network Consulting & Architecture",
-  "Network Design & Implementation",
-  "SD-WAN Solutions",
-  "Cloud & Hybrid Networking",
-  "Network Security",
-  "Routing & Switching",
-  "Wireless & Wi-Fi Solutions",
-  "Data Center Networking",
-  "Monitoring & Optimization",
-  "Managed IT & Network Support",
-  "IT & Network Procurement",
-  "Other Enquiry",
-];
+const officeMapUrl =
+  "https://www.google.com/maps/search/?api=1&query=Sai+Pradeepika+Residency+Plot+98+99+Flat+302+Sri+Balaji+Nagar+Colony+Puppalaguda+Manikonda+Hyderabad+500089";
 
 export default function ContactPage() {
   return (
@@ -92,8 +79,10 @@ export default function ContactPage() {
           </div>
 
           <h1 className="max-w-4xl text-4xl font-bold leading-tight md:text-6xl">
-            Let's Build a More
-            <span className="text-[#F07813]"> Secure & Connected </span>
+            Let&apos;s Build a More
+            <span className="text-[#F07813]">
+              {" "}Secure & Connected{" "}
+            </span>
             Business.
           </h1>
 
@@ -111,7 +100,7 @@ export default function ContactPage() {
             </a>
 
             <a
-              href="https://wa.me/919059120655 "
+              href="https://wa.me/919390627367"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 rounded-lg border border-white/30 px-7 py-4 font-semibold text-white transition hover:bg-white/10"
@@ -129,9 +118,11 @@ export default function ContactPage() {
             <p className="font-bold uppercase tracking-widest text-[#F07813]">
               Get In Touch
             </p>
+
             <h2 className="mt-3 text-3xl font-bold text-[#102B59] md:text-4xl">
-              We're Here to Help
+              We&apos;re Here to Help
             </h2>
+
             <p className="mx-auto mt-4 max-w-2xl leading-7 text-slate-600">
               Reach out through your preferred contact channel. Share your
               requirements and let us understand how we can assist.
@@ -146,7 +137,9 @@ export default function ContactPage() {
                 <a
                   key={item.title}
                   href={item.href}
-                  target={item.title === "Our Office" ? "_blank" : undefined}
+                  target={
+                    item.title === "Our Office" ? "_blank" : undefined
+                  }
                   rel={
                     item.title === "Our Office"
                       ? "noopener noreferrer"
@@ -177,9 +170,12 @@ export default function ContactPage() {
       </section>
 
       {/* FORM AND ADDRESS */}
-      <section id="contact-form" className="bg-slate-50 px-5 py-16 md:py-24">
+      <section
+        id="contact-form"
+        className="bg-slate-50 px-5 py-16 md:py-24"
+      >
         <div className="mx-auto grid max-w-7xl gap-12 lg:grid-cols-[1.15fr_0.85fr]">
-          {/* CONTACT FORM */}
+          {/* EMAILJS CONTACT FORM */}
           <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm md:p-10">
             <p className="font-bold uppercase tracking-widest text-[#F07813]">
               Send Your Enquiry
@@ -194,149 +190,7 @@ export default function ContactPage() {
               get in touch.
             </p>
 
-            <form
-              action="https://formsubmit.co/info@mithratechnet.com"
-              method="POST"
-              className="mt-8 space-y-5"
-            >
-              <input
-                type="hidden"
-                name="_subject"
-                value="New Website Enquiry - Mithratechnet"
-              />
-              <input type="hidden" name="_captcha" value="true" />
-              <input
-                type="hidden"
-                name="_next"
-                value="https://mithratechnet.com/contact?submitted=true"
-              />
-
-              <div className="grid gap-5 sm:grid-cols-2">
-                <div>
-                  <label
-                    htmlFor="name"
-                    className="mb-2 block text-sm font-semibold text-slate-700"
-                  >
-                    Full Name *
-                  </label>
-                  <input
-                    id="name"
-                    name="name"
-                    type="text"
-                    required
-                    placeholder="Enter your name"
-                    className="w-full rounded-lg border border-slate-300 px-4 py-3 outline-none transition focus:border-[#F07813] focus:ring-2 focus:ring-orange-100"
-                  />
-                </div>
-
-                <div>
-                  <label
-                    htmlFor="company"
-                    className="mb-2 block text-sm font-semibold text-slate-700"
-                  >
-                    Company Name
-                  </label>
-                  <input
-                    id="company"
-                    name="company"
-                    type="text"
-                    placeholder="Enter company name"
-                    className="w-full rounded-lg border border-slate-300 px-4 py-3 outline-none transition focus:border-[#F07813] focus:ring-2 focus:ring-orange-100"
-                  />
-                </div>
-              </div>
-
-              <div className="grid gap-5 sm:grid-cols-2">
-                <div>
-                  <label
-                    htmlFor="email"
-                    className="mb-2 block text-sm font-semibold text-slate-700"
-                  >
-                    Email Address *
-                  </label>
-                  <input
-                    id="email"
-                    name="email"
-                    type="email"
-                    required
-                    placeholder="you@example.com"
-                    className="w-full rounded-lg border border-slate-300 px-4 py-3 outline-none transition focus:border-[#F07813] focus:ring-2 focus:ring-orange-100"
-                  />
-                </div>
-
-                <div>
-                  <label
-                    htmlFor="phone"
-                    className="mb-2 block text-sm font-semibold text-slate-700"
-                  >
-                    Phone Number *
-                  </label>
-                  <input
-                    id="phone"
-                    name="phone"
-                    type="tel"
-                    required
-                    pattern="[0-9+() -]{8,20}"
-                    placeholder="+91 XXXXX XXXXX"
-                    className="w-full rounded-lg border border-slate-300 px-4 py-3 outline-none transition focus:border-[#F07813] focus:ring-2 focus:ring-orange-100"
-                  />
-                </div>
-              </div>
-
-              <div>
-                <label
-                  htmlFor="service"
-                  className="mb-2 block text-sm font-semibold text-slate-700"
-                >
-                  Service Required *
-                </label>
-                <select
-                  id="service"
-                  name="service"
-                  required
-                  defaultValue=""
-                  className="w-full rounded-lg border border-slate-300 bg-white px-4 py-3 outline-none transition focus:border-[#F07813] focus:ring-2 focus:ring-orange-100"
-                >
-                  <option value="" disabled>
-                    Select a service
-                  </option>
-                  {services.map((service) => (
-                    <option key={service} value={service}>
-                      {service}
-                    </option>
-                  ))}
-                </select>
-              </div>
-
-              <div>
-                <label
-                  htmlFor="message"
-                  className="mb-2 block text-sm font-semibold text-slate-700"
-                >
-                  Project Details *
-                </label>
-                <textarea
-                  id="message"
-                  name="message"
-                  rows={5}
-                  required
-                  placeholder="Describe your requirements..."
-                  className="w-full resize-y rounded-lg border border-slate-300 px-4 py-3 outline-none transition focus:border-[#F07813] focus:ring-2 focus:ring-orange-100"
-                />
-              </div>
-
-              <button
-                type="submit"
-                className="flex w-full items-center justify-center gap-2 rounded-lg bg-[#F07813] px-7 py-4 font-bold text-white transition hover:bg-orange-600"
-              >
-                Submit Enquiry <ArrowRight size={18} />
-              </button>
-
-              <p className="text-xs leading-5 text-slate-500">
-                By submitting this form, you agree to be contacted regarding
-                your enquiry.
-              </p>
-            </form>
+            <ContactForm />
           </div>
 
           {/* OFFICE INFORMATION */}
@@ -363,7 +217,7 @@ export default function ContactPage() {
               </p>
 
               <a
-                href="https://www.google.com/maps/search/?api=1&query=Sai+Pradeepika+Residency+Plot+98+99+Flat+302+Sri+Balaji+Nagar+Colony+Puppalaguda+Manikonda+Hyderabad+500089"
+                href={officeMapUrl}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="mt-7 inline-flex items-center gap-2 rounded-lg bg-[#F07813] px-5 py-3 font-semibold transition hover:bg-orange-600"
@@ -379,10 +233,12 @@ export default function ContactPage() {
                   Business Enquiries
                 </h3>
               </div>
+
               <p className="mt-4 leading-7 text-slate-600">
                 Contact us by phone, email or WhatsApp to discuss your IT
                 infrastructure and networking requirements.
               </p>
+
               <p className="mt-4 text-sm text-slate-500">
                 Please contact us to confirm availability for a meeting.
               </p>
@@ -395,10 +251,12 @@ export default function ContactPage() {
                   IT & Network Expertise
                 </h3>
               </div>
+
               <p className="mt-3 leading-7 text-slate-600">
                 Explore our IT infrastructure, networking, cloud and security
                 services for business environments.
               </p>
+
               <Link
                 href="/solutions"
                 className="mt-5 inline-flex items-center gap-2 font-bold text-[#F07813] hover:gap-3"
@@ -417,19 +275,21 @@ export default function ContactPage() {
             <div className="mb-3 flex items-center gap-2 text-orange-400">
               <Headphones size={20} />
               <span className="text-sm font-bold uppercase tracking-widest">
-                Let's Connect
+                Let&apos;s Connect
               </span>
             </div>
+
             <h2 className="text-2xl font-bold md:text-3xl">
               Have a Technology Requirement?
             </h2>
+
             <p className="mt-3 max-w-xl leading-7 text-slate-300">
               Talk to Mithratechnet about your next IT infrastructure project.
             </p>
           </div>
 
           <a
-            href="tel:+919059120655 "
+            href="tel:+919390627367"
             className="inline-flex shrink-0 items-center gap-2 rounded-lg bg-[#F07813] px-7 py-4 font-bold text-white transition hover:bg-orange-600"
           >
             <Phone size={18} /> Call Our Team
@@ -450,7 +310,7 @@ export default function ContactPage() {
               "@type": "Organization",
               name: "Mithratechnet",
               url: "https://mithratechnet.com",
-              telephone: "+919059120655 ",
+              telephone: "+919390627367",
               email: "info@mithratechnet.com",
               address: {
                 "@type": "PostalAddress",
@@ -463,7 +323,7 @@ export default function ContactPage() {
               },
               contactPoint: {
                 "@type": "ContactPoint",
-                telephone: "+919059120655 ",
+                telephone: "+919390627367",
                 email: "info@mithratechnet.com",
                 contactType: "customer service",
                 areaServed: "IN",
