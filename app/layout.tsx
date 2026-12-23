@@ -1,12 +1,13 @@
 
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
+import { GoogleTagManager } from "@next/third-parties/google";
 
 import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
+import FloatingContact from "./components/FloatingContact";
 
 import "./globals.css";
-import FloatingContact from "./components/FloatingContact";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -104,19 +105,20 @@ export default function RootLayout({
       lang="en-IN"
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
-      <body className="flex min-h-full flex-col bg-white font-sans">
+      <GoogleTagManager gtmId="GTM-TVWTHHZD" />
 
+      <body className="flex min-h-full flex-col bg-white font-sans">
         {/* Global Navigation */}
         <Navbar />
 
         {/* Page Content */}
-        <main className="flex-1">
-          {children}
-        </main>
-  <FloatingContact/>
+        <main className="flex-1">{children}</main>
+
+        {/* Floating Contact */}
+        <FloatingContact />
+
         {/* Global Footer */}
         <Footer />
-
       </body>
     </html>
   );
