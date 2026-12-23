@@ -245,9 +245,9 @@ export default function Footer() {
       <div className="border-t border-white/10">
         <div className="mx-auto flex max-w-[1440px] flex-col items-center justify-between gap-4 px-5 py-6 text-center sm:px-8 md:flex-row lg:px-14">
 
-          <p className="text-xs leading-6 text-slate-400">
-            © {new Date().getFullYear()} Mithra TechNet. All Rights Reserved.
-          </p>
+        <p className="text-xs leading-6 text-slate-400">
+  © 2026 Mithra TechNet. All Rights Reserved.
+</p>
 
           <div className="flex flex-wrap justify-center gap-5 text-xs text-slate-400">
             <Link
