@@ -22,8 +22,8 @@ const quickLinks = [
   { name: "Contact Us", href: "/contact" },
 ];
 
-const phoneNumber = "+919390627367";
-const displayPhone = "+91 9390627367";
+const phoneNumber = "+919059120655";
+const displayPhone = "+91 9059120655";
 const companyProfile =
   "/documents/Mithratechnet_Company_Profile.pdf";
 

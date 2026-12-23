@@ -42,8 +42,8 @@ const contactDetails = [
   {
     icon: Phone,
     title: "Call Us",
-    value: "+91 9390627367",
-    href: "tel:+919390627367",
+    value: "+91 9059120655",
+    href: "tel:+919059120655",
     description: "Speak with our team about your IT requirements.",
   },
   {
@@ -100,7 +100,7 @@ export default function ContactPage() {
             </a>
 
             <a
-              href="https://wa.me/919390627367"
+              href="https://wa.me/919059120655"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 rounded-lg border border-white/30 px-7 py-4 font-semibold text-white transition hover:bg-white/10"
@@ -289,7 +289,7 @@ export default function ContactPage() {
           </div>
 
           <a
-            href="tel:+919390627367"
+            href="tel:+919059120655"
             className="inline-flex shrink-0 items-center gap-2 rounded-lg bg-[#F07813] px-7 py-4 font-bold text-white transition hover:bg-orange-600"
           >
             <Phone size={18} /> Call Our Team
@@ -310,7 +310,7 @@ export default function ContactPage() {
               "@type": "Organization",
               name: "Mithratechnet",
               url: "https://mithratechnet.com",
-              telephone: "+919390627367",
+              telephone: "+919059120655",
               email: "info@mithratechnet.com",
               address: {
                 "@type": "PostalAddress",
@@ -323,7 +323,7 @@ export default function ContactPage() {
               },
               contactPoint: {
                 "@type": "ContactPoint",
-                telephone: "+919390627367",
+                telephone: "+919059120655",
                 email: "info@mithratechnet.com",
                 contactType: "customer service",
                 areaServed: "IN",
