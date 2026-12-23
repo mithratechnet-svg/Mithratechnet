@@ -3,16 +3,16 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import {
-  Building2,
+  Monitor,
+  Cpu,
   Factory,
-  Landmark,
-  HeartPulse,
   GraduationCap,
-  ShoppingCart,
   Hotel,
-  Truck,
-  Network,
+  Landmark,
+  Hospital,
+  Building2,
   ShieldCheck,
+  Network,
   Wifi,
   Cloud,
   ArrowUpRight,
@@ -20,34 +20,37 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Industries We Serve | IT Infrastructure Solutions Hyderabad",
+  title: "Industries We Serve | IT & Network Solutions Hyderabad",
   description:
-    "Explore IT infrastructure, enterprise networking and network security solutions for corporate offices, manufacturing, healthcare, banking, education, retail and logistics from Mithratechnet.",
+    "Mithra TechNet provides IT infrastructure consulting, enterprise networking, network security and connectivity solutions for IT, OEM, manufacturing, education, hotels, BFSI, hospitals, construction and government sectors.",
   keywords: [
     "IT solutions for industries Hyderabad",
-    "enterprise networking for businesses",
-    "IT infrastructure for manufacturing",
-    "healthcare network solutions",
-    "corporate network security",
-    "IT solutions for educational institutions",
-    "business network infrastructure Hyderabad",
+    "IT infrastructure solutions for OEMs",
+    "manufacturing network solutions",
+    "education IT infrastructure",
+    "hotel WiFi solutions",
+    "BFSI network security solutions",
+    "hospital network infrastructure",
+    "construction IT infrastructure",
+    "government network solutions",
+    "enterprise networking Hyderabad",
   ],
   alternates: {
     canonical: "https://mithratechnet.com/industries",
   },
   openGraph: {
-    title: "Industries We Serve | Mithratechnet",
+    title: "Industries We Serve | Mithra TechNet",
     description:
-      "IT infrastructure and network solutions for different business industries.",
+      "Explore IT infrastructure, enterprise networking and network security solutions across multiple industries.",
     url: "https://mithratechnet.com/industries",
-    siteName: "Mithratechnet",
+    siteName: "Mithra TechNet",
     type: "website",
     images: [
       {
-        url: "https://mithratechnet.com/images/industries-enterprise-network.jpg",
+        url: "https://mithratechnet.com/images/industries-enterprise-network.png",
         width: 1200,
         height: 630,
-        alt: "Enterprise IT infrastructure for different industries",
+        alt: "IT infrastructure and enterprise networking solutions",
       },
     ],
   },
@@ -55,124 +58,148 @@ export const metadata: Metadata = {
 
 const industries = [
   {
-    icon: Building2,
     number: "01",
-    title: "Corporate Offices",
-    image: "/images/industry-corporate-office.jpg",
-    alt: "Modern corporate office IT networking infrastructure",
+    title: "IT & Technology",
+    icon: Monitor,
     description:
-      "Corporate offices depend on reliable connectivity, secure access and dependable IT infrastructure. We help businesses plan network environments around their office operations and technology requirements.",
+      "Technology organizations require scalable, secure and reliable network infrastructure to support business operations, cloud platforms and connected workplaces.",
     solutions: [
-      "Office LAN and WAN networking",
-      "Enterprise Wi-Fi solutions",
+      "Enterprise LAN and WAN networking",
+      "Cloud and hybrid networking",
       "Network security planning",
-      "IT infrastructure support",
+      "Infrastructure monitoring",
     ],
   },
   {
-    icon: Factory,
     number: "02",
-    title: "Manufacturing",
-    image: "/images/industry-manufacturing.jpg",
-    alt: "Manufacturing facility and industrial technology environment",
+    title: "OEMs",
+    icon: Cpu,
     description:
-      "Manufacturing environments need dependable connectivity between offices, facilities and business systems. We help plan infrastructure and network connectivity based on operational requirements.",
+      "Original Equipment Manufacturers need dependable IT infrastructure and connectivity to support engineering operations, production environments and business systems.",
+    solutions: [
+      "Enterprise network architecture",
+      "Infrastructure consulting",
+      "Secure connectivity",
+      "Network design and planning",
+    ],
+  },
+  {
+    number: "03",
+    title: "Manufacturing",
+    icon: Factory,
+    description:
+      "Manufacturing facilities depend on reliable connectivity between offices, production areas and business systems. We help plan infrastructure around operational requirements.",
     solutions: [
       "Industrial network connectivity",
-      "Facility network infrastructure",
-      "Secure network access",
+      "LAN and WAN infrastructure",
+      "Wireless network planning",
       "Network monitoring",
     ],
   },
   {
-    icon: Landmark,
-    number: "03",
-    title: "Banking & Finance",
-    image: "/images/industry-banking.jpg",
-    alt: "Banking and financial business technology environment",
-    description:
-      "Financial environments require careful consideration of network security, connectivity and access management. We help plan infrastructure solutions around these technical requirements.",
-    solutions: [
-      "Secure network architecture",
-      "VPN connectivity",
-      "Access control planning",
-      "Multi-location connectivity",
-    ],
-  },
-  {
-    icon: HeartPulse,
     number: "04",
-    title: "Healthcare",
-    image: "/images/industry-healthcare.jpg",
-    alt: "Healthcare facility with connected IT infrastructure",
-    description:
-      "Healthcare facilities rely on connected systems and dependable network infrastructure. We help assess networking and wireless requirements for healthcare business environments.",
-    solutions: [
-      "Hospital network infrastructure",
-      "Wireless connectivity",
-      "Network segmentation planning",
-      "IT infrastructure support",
-    ],
-  },
-  {
-    icon: GraduationCap,
-    number: "05",
     title: "Education",
-    image: "/images/industry-education.jpg",
-    alt: "Educational campus with wireless and network infrastructure",
+    icon: GraduationCap,
     description:
-      "Educational institutions need scalable network connectivity for classrooms, offices, campuses and digital learning environments.",
+      "Schools, colleges and universities need dependable connectivity across classrooms, laboratories, administrative offices and campus facilities.",
     solutions: [
       "Campus network design",
-      "Enterprise Wi-Fi",
-      "Network security",
+      "Enterprise Wi-Fi solutions",
+      "Network security planning",
       "Multi-building connectivity",
     ],
   },
   {
-    icon: ShoppingCart,
-    number: "06",
-    title: "Retail & E-commerce",
-    image: "/images/industry-retail.jpg",
-    alt: "Retail business environment with digital technology",
-    description:
-      "Retail businesses need reliable connectivity across stores, offices and business systems. We help plan network infrastructure for distributed operations.",
-    solutions: [
-      "Retail network infrastructure",
-      "Branch connectivity",
-      "Wireless networking",
-      "Network support",
-    ],
-  },
-  {
+    number: "05",
+    title: "Hotels & Hospitality",
     icon: Hotel,
-    number: "07",
-    title: "Hospitality",
-    image: "/images/industry-hospitality.jpg",
-    alt: "Hospitality property with guest wireless networking",
     description:
-      "Hotels and hospitality businesses need dependable wireless and network infrastructure for their operational and guest connectivity requirements.",
+      "Hotels and hospitality businesses require reliable wireless connectivity and network infrastructure for guest access, staff operations and connected business systems.",
     solutions: [
       "Guest Wi-Fi infrastructure",
-      "Office networking",
-      "Wireless access planning",
+      "Wireless access point planning",
+      "Office network connectivity",
       "Network security",
     ],
   },
   {
-    icon: Truck,
-    number: "08",
-    title: "Logistics & Transportation",
-    image: "/images/industry-logistics.jpg",
-    alt: "Logistics warehouse and transportation business environment",
+    number: "06",
+    title: "BFSI",
+    icon: Landmark,
     description:
-      "Logistics businesses often operate across warehouses, offices and multiple locations. We help plan network connectivity to support their infrastructure requirements.",
+      "Banking, financial services and insurance organizations require carefully planned network infrastructure, secure connectivity and access management.",
     solutions: [
-      "Warehouse connectivity",
-      "WAN and SD-WAN solutions",
-      "Multi-location networking",
-      "Infrastructure monitoring",
+      "Secure network architecture",
+      "VPN connectivity",
+      "Network segmentation planning",
+      "Multi-branch connectivity",
     ],
+  },
+  {
+    number: "07",
+    title: "Hospitals & Healthcare",
+    icon: Hospital,
+    description:
+      "Hospitals and healthcare facilities depend on reliable IT infrastructure to support connected systems, administrative operations and wireless connectivity.",
+    solutions: [
+      "Hospital network infrastructure",
+      "Wireless connectivity",
+      "Network segmentation planning",
+      "Infrastructure support",
+    ],
+  },
+  {
+    number: "08",
+    title: "Construction",
+    icon: Building2,
+    description:
+      "Construction companies and infrastructure developers need connectivity across offices, project locations and operational facilities.",
+    solutions: [
+      "Project site connectivity",
+      "WAN and SD-WAN solutions",
+      "Wireless infrastructure",
+      "Network security planning",
+    ],
+  },
+  {
+    number: "09",
+    title: "Government",
+    icon: ShieldCheck,
+    description:
+      "Government departments and public-sector organizations require dependable network infrastructure, secure connectivity and structured IT planning.",
+    solutions: [
+      "Enterprise network architecture",
+      "Secure network connectivity",
+      "Infrastructure planning",
+      "Network monitoring",
+    ],
+  },
+];
+
+const capabilities = [
+  {
+    icon: Network,
+    title: "Enterprise Networking",
+    description:
+      "Network architecture, LAN, WAN, routing, switching and business connectivity.",
+  },
+  {
+    icon: ShieldCheck,
+    title: "Network Security",
+    description:
+      "Firewall, VPN, network segmentation and access control planning.",
+  },
+  {
+    icon: Wifi,
+    title: "Wireless Connectivity",
+    description:
+      "Enterprise Wi-Fi infrastructure and wireless network planning.",
+  },
+  {
+    icon: Cloud,
+    title: "Cloud Networking",
+    description:
+      "Cloud, hybrid and on-premises network connectivity solutions.",
   },
 ];
 
@@ -182,10 +209,10 @@ const schema = {
   name: "Industries We Serve",
   url: "https://mithratechnet.com/industries",
   description:
-    "Industry-focused IT infrastructure, networking and network security solutions from Mithratechnet.",
+    "IT infrastructure consulting, networking and network security solutions across nine business sectors.",
   publisher: {
     "@type": "Organization",
-    name: "Mithratechnet",
+    name: "Mithra TechNet",
     url: "https://mithratechnet.com",
   },
   mainEntity: {
@@ -208,7 +235,7 @@ export default function IndustriesPage() {
         }}
       />
 
-      {/* Hero */}
+      {/* Hero Section - Keep Starting Image */}
       <section className="relative overflow-hidden bg-[#0B1D38] py-20 sm:py-24 lg:py-28">
         <div className="absolute -right-40 -top-40 h-96 w-96 rounded-full bg-blue-500/10 blur-3xl" />
         <div className="absolute -bottom-40 -left-40 h-96 w-96 rounded-full bg-orange-500/10 blur-3xl" />
@@ -230,15 +257,15 @@ export default function IndustriesPage() {
             <h1 className="mt-6 text-4xl font-extrabold leading-tight text-white sm:text-5xl lg:text-6xl">
               IT Infrastructure Solutions for
               <span className="text-[#F07813]">
-                {" "}Different Industries
+                {" "}Every Industry
               </span>
             </h1>
 
             <p className="mt-6 max-w-xl text-base leading-8 text-blue-100/80 sm:text-lg">
-              From corporate offices and manufacturing to healthcare,
-              education and logistics, explore IT infrastructure and
-              enterprise networking solutions designed around business
-              requirements.
+              Supporting IT and technology companies, OEMs, manufacturers,
+              educational institutions, hotels, financial organizations,
+              hospitals, construction businesses and government environments
+              with enterprise networking and IT infrastructure solutions.
             </p>
 
             <Link
@@ -252,8 +279,8 @@ export default function IndustriesPage() {
 
           <div className="relative aspect-[4/3] overflow-hidden rounded-3xl border border-white/10 bg-white/5">
             <Image
-              src="/images/industries-enterprise-network.jpg"
-              alt="Enterprise networking and IT infrastructure for business industries"
+              src="/images/industries-enterprise-network.png"
+              alt="Enterprise networking and IT infrastructure for different industries"
               fill
               priority
               sizes="(max-width: 768px) 100vw, 50vw"
@@ -263,7 +290,7 @@ export default function IndustriesPage() {
         </div>
       </section>
 
-      {/* Intro */}
+      {/* Introduction - Keep Existing Image */}
       <section className="py-20 sm:py-24">
         <div className="mx-auto grid max-w-7xl items-center gap-12 px-5 sm:px-8 lg:grid-cols-2 lg:gap-16 lg:px-10">
           <div>
@@ -278,28 +305,28 @@ export default function IndustriesPage() {
             <p className="mt-6 leading-8 text-slate-600">
               Every industry operates differently and has its own
               infrastructure, connectivity and security requirements.
-              A corporate office, manufacturing facility and healthcare
-              environment may need different network approaches.
+              A corporate IT environment, manufacturing facility and
+              healthcare organization may need different network approaches.
             </p>
 
             <p className="mt-4 leading-8 text-slate-600">
-              Mithratechnet focuses on understanding these requirements
+              Mithra TechNet focuses on understanding these requirements
               before planning IT infrastructure, enterprise networking,
               wireless connectivity and network security solutions.
             </p>
 
             <Link
-              href="/solutions"
+              href="/services"
               className="mt-8 inline-flex items-center gap-2 font-bold text-[#F07813] hover:text-[#102B59]"
             >
-              Explore Our Technology Solutions
+              Explore Our Technology Services
               <ArrowUpRight size={18} />
             </Link>
           </div>
 
           <div className="relative aspect-[4/3] overflow-hidden rounded-3xl bg-slate-100">
             <Image
-              src="/images/industries-network-engineering.jpg"
+              src="/images/industries-network-engineering.png"
               alt="Enterprise network engineering and infrastructure planning"
               fill
               sizes="(max-width: 768px) 100vw, 50vw"
@@ -309,7 +336,7 @@ export default function IndustriesPage() {
         </div>
       </section>
 
-      {/* Industry Cards */}
+      {/* Industry Cards - Icons Instead of Images */}
       <section className="bg-[#F5F8FC] py-20 sm:py-24">
         <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
           <div className="mx-auto max-w-3xl text-center">
@@ -318,13 +345,12 @@ export default function IndustriesPage() {
             </span>
 
             <h2 className="mt-4 text-3xl font-extrabold text-[#102B59] sm:text-4xl">
-              Industries We Support
+              Industries We Serve
             </h2>
 
             <p className="mt-5 leading-8 text-slate-600">
-              Explore how IT infrastructure and networking solutions can
-              address the technical requirements of different business
-              environments.
+              Explore IT infrastructure and enterprise networking capabilities
+              for different business and operational environments.
             </p>
           </div>
 
@@ -335,28 +361,22 @@ export default function IndustriesPage() {
               return (
                 <article
                   key={industry.number}
-                  className="group overflow-hidden rounded-2xl border border-slate-200 bg-white transition-all duration-300 hover:-translate-y-1 hover:border-orange-200 hover:shadow-xl"
+                  className="group relative overflow-hidden rounded-2xl border border-slate-200 bg-white p-7 transition-all duration-300 hover:-translate-y-2 hover:border-orange-200 hover:shadow-xl hover:shadow-blue-900/10"
                 >
-                  <div className="relative aspect-[16/10] overflow-hidden bg-slate-100">
-                    <Image
-                      src={industry.image}
-                      alt={industry.alt}
-                      fill
-                      sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
-                      className="object-cover transition-transform duration-500 group-hover:scale-105"
-                    />
+                  <div className="absolute -right-12 -top-12 h-36 w-36 rounded-full bg-blue-50 transition-transform duration-500 group-hover:scale-150" />
 
-                    <div className="absolute left-4 top-4 flex h-12 w-12 items-center justify-center rounded-xl bg-white text-[#102B59] shadow-lg">
-                      <Icon size={24} />
-                    </div>
-                  </div>
+                  <div className="relative z-10">
+                    <div className="flex items-center justify-between">
+                      <div className="flex h-16 w-16 items-center justify-center rounded-2xl border border-blue-100 bg-gradient-to-br from-blue-50 to-cyan-50 text-[#102B59] transition-all duration-300 group-hover:border-[#F07813] group-hover:bg-[#F07813] group-hover:text-white">
+                        <Icon size={32} strokeWidth={1.7} />
+                      </div>
 
-                  <div className="p-6">
-                    <div className="text-xs font-bold tracking-widest text-[#F07813]">
-                      INDUSTRY {industry.number}
+                      <span className="text-sm font-extrabold tracking-widest text-slate-300 transition-colors group-hover:text-[#F07813]">
+                        {industry.number}
+                      </span>
                     </div>
 
-                    <h3 className="mt-2 text-xl font-bold text-[#102B59]">
+                    <h3 className="mt-7 text-xl font-bold text-[#102B59]">
                       {industry.title}
                     </h3>
 
@@ -387,7 +407,7 @@ export default function IndustriesPage() {
 
                     <Link
                       href="/contact"
-                      className="mt-6 inline-flex items-center gap-2 text-sm font-bold text-[#F07813] hover:text-[#102B59]"
+                      className="mt-6 inline-flex items-center gap-2 text-sm font-bold text-[#F07813] transition hover:text-[#102B59]"
                     >
                       Discuss Your Requirements
                       <ArrowUpRight size={17} />
@@ -409,48 +429,25 @@ export default function IndustriesPage() {
             </span>
 
             <h2 className="mt-4 text-3xl font-extrabold text-[#102B59] sm:text-4xl">
-              Technology Areas Across Industries
+              Technology Solutions Across Industries
             </h2>
           </div>
 
           <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-            {[
-              {
-                icon: Network,
-                title: "Enterprise Networking",
-                description:
-                  "Network architecture, LAN, WAN and business connectivity.",
-              },
-              {
-                icon: ShieldCheck,
-                title: "Network Security",
-                description:
-                  "Firewall, VPN, network segmentation and access controls.",
-              },
-              {
-                icon: Wifi,
-                title: "Wireless Connectivity",
-                description:
-                  "Wireless planning and enterprise Wi-Fi infrastructure.",
-              },
-              {
-                icon: Cloud,
-                title: "Cloud Networking",
-                description:
-                  "Cloud and on-premises infrastructure connectivity.",
-              },
-            ].map((item) => {
+            {capabilities.map((item) => {
               const Icon = item.icon;
 
               return (
                 <div
                   key={item.title}
-                  className="rounded-2xl border border-slate-200 p-6"
+                  className="rounded-2xl border border-slate-200 p-6 transition hover:border-orange-200 hover:shadow-lg"
                 >
                   <Icon size={28} className="text-[#F07813]" />
+
                   <h3 className="mt-5 text-lg font-bold text-[#102B59]">
                     {item.title}
                   </h3>
+
                   <p className="mt-3 text-sm leading-7 text-slate-500">
                     {item.description}
                   </p>
@@ -488,10 +485,10 @@ export default function IndustriesPage() {
             </Link>
 
             <a
-              href="tel:+919390627367"
+              href="tel:+919059120655 "
               className="inline-flex items-center justify-center rounded-lg border border-white/30 px-7 py-4 text-sm font-bold text-white transition hover:bg-white hover:text-[#102B59]"
             >
-              Call +91 9390627367
+              Call +91 9059120655 
             </a>
           </div>
         </div>

@@ -17,14 +17,22 @@ import {
   CheckCircle2,
   ArrowRight,
   ArrowUpRight,
-  Clock,
   Building2,
+  Clock,
+  Laptop,
+  Database,
+  Gauge,
+  Router,
+  LockKeyhole,
+  HardDrive,
+  Cable,
+  LifeBuoy,
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "IT Support & Network Maintenance in Hyderabad | Mithratechnet",
+  title: "IT Support & Network Maintenance in Hyderabad | Mithra TechNet",
   description:
-    "Get IT support, network troubleshooting, infrastructure maintenance and managed IT assistance from Mithratechnet. Explore business IT support solutions in Hyderabad.",
+    "Get IT support, network troubleshooting, infrastructure maintenance and managed IT assistance from Mithra TechNet in Hyderabad. Explore business IT and network support services.",
   keywords: [
     "IT support Hyderabad",
     "managed IT support Hyderabad",
@@ -34,16 +42,18 @@ export const metadata: Metadata = {
     "network maintenance services",
     "business IT support",
     "enterprise network support",
+    "IT maintenance Hyderabad",
+    "network technical support Hyderabad",
   ],
   alternates: {
     canonical: "https://mithratechnet.com/support",
   },
   openGraph: {
-    title: "IT Support & Network Maintenance | Mithratechnet",
+    title: "IT Support & Network Maintenance | Mithra TechNet",
     description:
-      "Explore IT infrastructure support, network troubleshooting and managed IT assistance for businesses.",
+      "Explore IT infrastructure support, network troubleshooting and managed IT assistance for businesses in Hyderabad.",
     url: "https://mithratechnet.com/support",
-    siteName: "Mithratechnet",
+    siteName: "Mithra TechNet",
     type: "website",
     images: [
       {
@@ -59,6 +69,7 @@ export const metadata: Metadata = {
 const supportServices = [
   {
     icon: Network,
+    number: "01",
     title: "Network Troubleshooting",
     description:
       "Identify and investigate network connectivity problems, communication issues and infrastructure-related challenges.",
@@ -70,9 +81,10 @@ const supportServices = [
   },
   {
     icon: Server,
+    number: "02",
     title: "IT Infrastructure Support",
     description:
-      "Technical assistance for business IT infrastructure and network equipment based on your environment.",
+      "Technical assistance for business IT infrastructure and network equipment based on your existing environment.",
     points: [
       "Infrastructure issue assessment",
       "Server and network assistance",
@@ -81,6 +93,7 @@ const supportServices = [
   },
   {
     icon: ShieldCheck,
+    number: "03",
     title: "Network Security Support",
     description:
       "Assistance with network security configurations and infrastructure protection requirements.",
@@ -92,6 +105,7 @@ const supportServices = [
   },
   {
     icon: Wifi,
+    number: "04",
     title: "Wireless Network Support",
     description:
       "Troubleshoot wireless connectivity and review Wi-Fi infrastructure requirements for business environments.",
@@ -103,6 +117,7 @@ const supportServices = [
   },
   {
     icon: Activity,
+    number: "05",
     title: "Network Monitoring & Optimization",
     description:
       "Review network performance and identify opportunities to improve infrastructure visibility and reliability.",
@@ -114,6 +129,7 @@ const supportServices = [
   },
   {
     icon: Settings,
+    number: "06",
     title: "Managed IT & Network Support",
     description:
       "Discuss ongoing IT and network assistance based on your business environment and agreed support requirements.",
@@ -156,6 +172,93 @@ const process = [
   },
 ];
 
+const supportAreas = [
+  {
+    icon: Network,
+    title: "Network Infrastructure",
+    description:
+      "Connectivity, routing, switching and network configuration assistance.",
+  },
+  {
+    icon: Server,
+    title: "Server Infrastructure",
+    description:
+      "Server connectivity, hardware-related issues and infrastructure assistance.",
+  },
+  {
+    icon: ShieldCheck,
+    title: "Security Infrastructure",
+    description:
+      "Firewall, VPN, access control and network security configuration support.",
+  },
+  {
+    icon: Wifi,
+    title: "Wireless Connectivity",
+    description:
+      "Wireless access points, Wi-Fi connectivity and coverage assessment.",
+  },
+];
+
+const maintenanceActivities = [
+  {
+    icon: Activity,
+    title: "Performance Reviews",
+    description:
+      "Review network performance and identify connectivity or infrastructure bottlenecks.",
+  },
+  {
+    icon: LockKeyhole,
+    title: "Security Configuration Reviews",
+    description:
+      "Review network access, security settings and infrastructure protection requirements.",
+  },
+  {
+    icon: Gauge,
+    title: "Infrastructure Optimization",
+    description:
+      "Identify configuration and capacity improvements based on operational requirements.",
+  },
+  {
+    icon: ClipboardCheck,
+    title: "Maintenance Planning",
+    description:
+      "Discuss maintenance activities and support requirements for business IT environments.",
+  },
+];
+
+const faqs = [
+  {
+    question: "What IT support services does Mithra TechNet provide?",
+    answer:
+      "Mithra TechNet provides IT infrastructure assistance, network troubleshooting, network security support, wireless connectivity support, network performance assessment and managed IT support discussions.",
+  },
+  {
+    question: "Does Mithra TechNet provide IT support in Hyderabad?",
+    answer:
+      "Yes. Mithra TechNet is based in Hyderabad and offers IT infrastructure and network support assistance for businesses. Contact the team to discuss your location and technical requirements.",
+  },
+  {
+    question: "Can you troubleshoot network connectivity problems?",
+    answer:
+      "Network troubleshooting can cover LAN and WAN connectivity, routing and switching issues, wireless connectivity, configuration problems and infrastructure-related communication issues.",
+  },
+  {
+    question: "Do you provide network maintenance assistance?",
+    answer:
+      "Support requirements can include infrastructure reviews, network performance assessment, configuration reviews, maintenance planning and technical troubleshooting. The scope can be discussed based on your environment.",
+  },
+  {
+    question: "Can you help with firewall and VPN issues?",
+    answer:
+      "Yes. Network security support can include reviewing firewall configurations, VPN connectivity, network access requirements and security-related infrastructure settings.",
+  },
+  {
+    question: "How can I request IT support?",
+    answer:
+      "You can contact Mithra TechNet by phone or email. Share your technical issue, existing infrastructure details and business requirements so the team can discuss the next steps.",
+  },
+];
+
 const schema = {
   "@context": "https://schema.org",
   "@type": "Service",
@@ -167,9 +270,9 @@ const schema = {
   url: "https://mithratechnet.com/support",
   provider: {
     "@type": "Organization",
-    name: "Mithratechnet",
+    name: "Mithra TechNet",
     url: "https://mithratechnet.com",
-    telephone: "+91 9390627367",
+    telephone: "+91 9059120655 ",
     email: "info@mithratechnet.com",
   },
   areaServed: {
@@ -178,9 +281,23 @@ const schema = {
   },
 };
 
+const faqSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: faqs.map((faq) => ({
+    "@type": "Question",
+    name: faq.question,
+    acceptedAnswer: {
+      "@type": "Answer",
+      text: faq.answer,
+    },
+  })),
+};
+
 export default function SupportPage() {
   return (
     <main className="min-h-screen overflow-hidden bg-white">
+      {/* STRUCTURED DATA */}
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
@@ -188,7 +305,14 @@ export default function SupportPage() {
         }}
       />
 
-      {/* Hero */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(faqSchema).replace(/</g, "\\u003c"),
+        }}
+      />
+
+      {/* HERO - ONLY IMAGE ON THIS PAGE */}
       <section className="relative overflow-hidden bg-[#0B1D38] py-20 sm:py-24 lg:py-28">
         <div className="absolute -right-40 -top-40 h-96 w-96 rounded-full bg-blue-500/10 blur-3xl" />
         <div className="absolute -bottom-40 -left-40 h-96 w-96 rounded-full bg-orange-500/10 blur-3xl" />
@@ -229,18 +353,33 @@ export default function SupportPage() {
               </Link>
 
               <a
-                href="tel:+919390627367"
+                href="tel:+919059120655 "
                 className="inline-flex items-center gap-3 rounded-lg border border-white/30 px-6 py-4 text-sm font-bold text-white transition hover:bg-white hover:text-[#102B59]"
               >
                 <Headset size={18} />
                 Call Our Team
               </a>
             </div>
+
+            <div className="mt-9 flex flex-wrap gap-x-6 gap-y-3 text-sm text-blue-100/80">
+              <span className="flex items-center gap-2">
+                <CheckCircle2 size={17} className="text-orange-400" />
+                Network Support
+              </span>
+              <span className="flex items-center gap-2">
+                <CheckCircle2 size={17} className="text-orange-400" />
+                IT Maintenance
+              </span>
+              <span className="flex items-center gap-2">
+                <CheckCircle2 size={17} className="text-orange-400" />
+                Technical Assistance
+              </span>
+            </div>
           </div>
 
-          <div className="relative aspect-[4/3] overflow-hidden rounded-3xl border border-white/10 bg-white/5">
+          <div className="relative aspect-[4/3] overflow-hidden rounded-3xl border border-white/10 bg-white/5 shadow-2xl">
             <Image
-              src="/images/it-support-team.jpg"
+              src="/images/it-support-network-maintenance.png"
               alt="IT professional providing technical support for business network infrastructure"
               fill
               priority
@@ -251,7 +390,7 @@ export default function SupportPage() {
         </div>
       </section>
 
-      {/* Introduction */}
+      {/* INTRODUCTION - ICONS INSTEAD OF IMAGE */}
       <section className="py-20 sm:py-24">
         <div className="mx-auto grid max-w-7xl items-center gap-12 px-5 sm:px-8 lg:grid-cols-2 lg:gap-16 lg:px-10">
           <div>
@@ -271,7 +410,7 @@ export default function SupportPage() {
             </p>
 
             <p className="mt-4 leading-8 text-slate-600">
-              Mithratechnet provides IT and network support assistance
+              Mithra TechNet provides IT and network support assistance
               focused on understanding technical issues and identifying
               suitable troubleshooting and maintenance approaches.
             </p>
@@ -284,10 +423,7 @@ export default function SupportPage() {
                 "Wireless connectivity support",
               ].map((item) => (
                 <div key={item} className="flex items-center gap-3">
-                  <CheckCircle2
-                    size={19}
-                    className="text-[#F07813]"
-                  />
+                  <CheckCircle2 size={19} className="text-[#F07813]" />
                   <span className="text-sm font-semibold text-slate-700">
                     {item}
                   </span>
@@ -296,19 +432,28 @@ export default function SupportPage() {
             </div>
           </div>
 
-          <div className="relative aspect-[4/3] overflow-hidden rounded-3xl bg-slate-100">
-            <Image
-              src="/images/it-network-troubleshooting.jpg"
-              alt="Network technician diagnosing enterprise network connectivity"
-              fill
-              sizes="(max-width: 768px) 100vw, 50vw"
-              className="object-cover"
-            />
+          <div className="grid grid-cols-2 gap-4">
+            {supportAreas.map((item) => (
+              <div
+                key={item.title}
+                className="rounded-2xl border border-slate-200 bg-slate-50 p-6 transition hover:-translate-y-1 hover:border-orange-300 hover:shadow-lg"
+              >
+                <item.icon size={31} className="text-[#F07813]" />
+
+                <h3 className="mt-5 font-bold text-[#102B59]">
+                  {item.title}
+                </h3>
+
+                <p className="mt-2 text-sm leading-6 text-slate-500">
+                  {item.description}
+                </p>
+              </div>
+            ))}
           </div>
         </div>
       </section>
 
-      {/* Support Services */}
+      {/* SUPPORT SERVICES */}
       <section className="bg-[#F5F8FC] py-20 sm:py-24">
         <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
           <div className="mx-auto max-w-3xl text-center">
@@ -335,8 +480,14 @@ export default function SupportPage() {
                   key={service.title}
                   className="group rounded-2xl border border-slate-200 bg-white p-7 transition-all duration-300 hover:-translate-y-1 hover:border-orange-200 hover:shadow-xl"
                 >
-                  <div className="flex h-14 w-14 items-center justify-center rounded-xl bg-blue-50 text-[#102B59] transition group-hover:bg-[#102B59] group-hover:text-white">
-                    <Icon size={26} />
+                  <div className="flex items-center justify-between">
+                    <div className="flex h-14 w-14 items-center justify-center rounded-xl bg-blue-50 text-[#102B59] transition group-hover:bg-[#102B59] group-hover:text-white">
+                      <Icon size={26} />
+                    </div>
+
+                    <span className="text-3xl font-extrabold text-slate-100">
+                      {service.number}
+                    </span>
                   </div>
 
                   <h3 className="mt-6 text-xl font-bold text-[#102B59]">
@@ -368,7 +519,7 @@ export default function SupportPage() {
         </div>
       </section>
 
-      {/* Support Process */}
+      {/* SUPPORT PROCESS */}
       <section className="py-20 sm:py-24">
         <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
           <div className="mx-auto max-w-3xl text-center">
@@ -418,19 +569,9 @@ export default function SupportPage() {
         </div>
       </section>
 
-      {/* Support Benefits */}
+      {/* SUPPORT BENEFITS - ICONS INSTEAD OF IMAGE */}
       <section className="bg-[#F5F8FC] py-20 sm:py-24">
-        <div className="mx-auto grid max-w-7xl items-center gap-12 px-5 sm:px-8 lg:grid-cols-2 lg:px-10">
-          <div className="relative aspect-[4/3] overflow-hidden rounded-3xl bg-slate-100">
-            <Image
-              src="/images/it-support-network-maintenance.jpg"
-              alt="IT engineer maintaining enterprise network infrastructure"
-              fill
-              sizes="(max-width: 768px) 100vw, 50vw"
-              className="object-cover"
-            />
-          </div>
-
+        <div className="mx-auto grid max-w-7xl items-center gap-12 px-5 sm:px-8 lg:grid-cols-[0.9fr_1.1fr] lg:px-10">
           <div>
             <span className="text-xs font-bold uppercase tracking-widest text-[#F07813]">
               Infrastructure Maintenance
@@ -446,36 +587,49 @@ export default function SupportPage() {
               and manage their IT environments.
             </p>
 
-            <div className="mt-7 space-y-4">
-              {[
-                "Review network infrastructure requirements",
-                "Identify connectivity and performance issues",
-                "Assess equipment and configuration needs",
-                "Discuss ongoing technical support requirements",
-              ].map((item) => (
-                <div key={item} className="flex items-start gap-3">
-                  <CheckCircle2
-                    size={19}
-                    className="mt-0.5 shrink-0 text-[#F07813]"
-                  />
-                  <span className="text-sm font-semibold text-slate-700">
-                    {item}
-                  </span>
+            <p className="mt-4 leading-8 text-slate-600">
+              Maintenance requirements depend on the infrastructure,
+              equipment, network configuration and operational priorities
+              of each business.
+            </p>
+
+            <Link
+              href="/contact"
+              className="mt-7 inline-flex items-center gap-2 font-bold text-[#F07813] hover:text-[#102B59]"
+            >
+              Discuss Maintenance Requirements
+              <ArrowRight size={18} />
+            </Link>
+          </div>
+
+          <div className="grid gap-5 sm:grid-cols-2">
+            {maintenanceActivities.map((item) => (
+              <article
+                key={item.title}
+                className="rounded-2xl border border-slate-200 bg-white p-6 transition hover:border-orange-300 hover:shadow-md"
+              >
+                <div className="mb-5 flex h-12 w-12 items-center justify-center rounded-xl bg-orange-50 text-[#F07813]">
+                  <item.icon size={25} />
                 </div>
-              ))}
-            </div>
+
+                <h3 className="font-bold text-[#102B59]">
+                  {item.title}
+                </h3>
+
+                <p className="mt-3 text-sm leading-7 text-slate-500">
+                  {item.description}
+                </p>
+              </article>
+            ))}
           </div>
         </div>
       </section>
 
-      {/* Business Types */}
+      {/* BUSINESS ENVIRONMENTS */}
       <section className="py-20">
         <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
           <div className="mx-auto max-w-3xl text-center">
-            <Building2
-              size={32}
-              className="mx-auto text-[#F07813]"
-            />
+            <Building2 size={32} className="mx-auto text-[#F07813]" />
 
             <h2 className="mt-4 text-3xl font-extrabold text-[#102B59] sm:text-4xl">
               IT Support for Different Business Environments
@@ -487,32 +641,128 @@ export default function SupportPage() {
             </p>
           </div>
 
-          <div className="mt-10 flex flex-wrap justify-center gap-3">
+          <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
             {[
-              "Corporate Offices",
-              "Manufacturing",
-              "Healthcare",
-              "Banking & Finance",
-              "Education",
-              "Retail",
-              "Hospitality",
-              "Logistics",
+              {
+                icon: Building2,
+                title: "Corporate Offices",
+                description:
+                  "Workplace connectivity, user systems and business IT infrastructure.",
+              },
+              {
+                icon: Server,
+                title: "Manufacturing",
+                description:
+                  "Network connectivity and infrastructure support for operational environments.",
+              },
+              {
+                icon: MonitorCheck,
+                title: "Healthcare",
+                description:
+                  "Business network and computing infrastructure assistance.",
+              },
+              {
+                icon: ShieldCheck,
+                title: "Banking & Finance",
+                description:
+                  "Network access, connectivity and security support requirements.",
+              },
+              {
+                icon: Laptop,
+                title: "Education",
+                description:
+                  "Campus network, wireless and computing support requirements.",
+              },
+              {
+                icon: MonitorCheck,
+                title: "Retail",
+                description:
+                  "Business systems, workplace devices and network connectivity.",
+              },
+              {
+                icon: Wifi,
+                title: "Hospitality",
+                description:
+                  "Wireless connectivity and business IT infrastructure support.",
+              },
+              {
+                icon: Database,
+                title: "Logistics",
+                description:
+                  "Network and IT infrastructure assistance for business operations.",
+              },
             ].map((item) => (
-              <span
-                key={item}
-                className="rounded-full border border-slate-200 bg-white px-5 py-3 text-sm font-semibold text-[#102B59]"
+              <article
+                key={item.title}
+                className="rounded-xl border border-slate-200 bg-white p-6 transition hover:-translate-y-1 hover:border-orange-300 hover:shadow-md"
               >
-                {item}
-              </span>
+                <item.icon size={27} className="text-[#F07813]" />
+
+                <h3 className="mt-4 font-bold text-[#102B59]">
+                  {item.title}
+                </h3>
+
+                <p className="mt-2 text-sm leading-6 text-slate-500">
+                  {item.description}
+                </p>
+              </article>
             ))}
           </div>
         </div>
       </section>
 
-      {/* Contact CTA */}
+      {/* FAQ */}
+      <section className="bg-[#F5F8FC] py-20 sm:py-24">
+        <div className="mx-auto max-w-5xl px-5 sm:px-8">
+          <div className="mb-12 text-center">
+            <span className="text-xs font-bold uppercase tracking-widest text-[#F07813]">
+              Frequently Asked Questions
+            </span>
+
+            <h2 className="mt-4 text-3xl font-extrabold text-[#102B59] sm:text-4xl">
+              IT Support Questions & Answers
+            </h2>
+
+            <p className="mt-5 leading-7 text-slate-600">
+              Learn more about network troubleshooting, IT maintenance
+              and business infrastructure support.
+            </p>
+          </div>
+
+          <div className="space-y-4">
+            {faqs.map((faq, index) => (
+              <details
+                key={faq.question}
+                className="group rounded-xl border border-slate-200 bg-white p-6 open:border-orange-300"
+              >
+                <summary className="flex cursor-pointer list-none items-center justify-between gap-5 font-semibold text-[#102B59]">
+                  <span>
+                    <span className="mr-3 text-orange-500">
+                      {String(index + 1).padStart(2, "0")}
+                    </span>
+                    {faq.question}
+                  </span>
+
+                  <span className="text-2xl text-orange-500 transition group-open:rotate-45">
+                    +
+                  </span>
+                </summary>
+
+                <p className="mt-5 border-t border-slate-100 pt-5 text-sm leading-8 text-slate-600">
+                  {faq.answer}
+                </p>
+              </details>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* CONTACT CTA */}
       <section className="bg-[#0B1D38] px-5 py-20 sm:px-8">
         <div className="mx-auto max-w-4xl text-center">
-          <span className="text-xs font-bold uppercase tracking-widest text-orange-300">
+          <Headset size={35} className="mx-auto text-orange-400" />
+
+          <span className="mt-5 inline-block text-xs font-bold uppercase tracking-widest text-orange-300">
             Need Technical Assistance?
           </span>
 
@@ -521,7 +771,7 @@ export default function SupportPage() {
           </h2>
 
           <p className="mx-auto mt-5 max-w-2xl leading-8 text-blue-100/80">
-            Contact Mithratechnet to discuss network troubleshooting,
+            Contact Mithra TechNet to discuss network troubleshooting,
             IT infrastructure maintenance and technical support
             requirements for your business.
           </p>
@@ -536,13 +786,21 @@ export default function SupportPage() {
             </Link>
 
             <a
-              href="tel:+919390627367"
+              href="tel:+919059120655 "
               className="inline-flex items-center justify-center gap-2 rounded-lg border border-white/30 px-7 py-4 text-sm font-bold text-white transition hover:bg-white hover:text-[#102B59]"
             >
               <Headset size={18} />
-              +91 9390627367
+              +91 9059120655 
             </a>
           </div>
+
+          <a
+            href="mailto:info@mithratechnet.com"
+            className="mt-7 inline-flex items-center gap-2 text-sm text-slate-300 transition hover:text-orange-400"
+          >
+            info@mithratechnet.com
+            <ArrowRight size={16} />
+          </a>
         </div>
       </section>
     </main>

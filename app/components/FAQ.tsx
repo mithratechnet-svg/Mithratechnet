@@ -48,7 +48,7 @@ const faqs = [
   {
     question: "How can I request an IT infrastructure consultation?",
     answer:
-      "You can contact Mithratechnet through our contact page, call +91 9390627367 or email info@mithratechnet.com. Share your project requirements and our team can discuss the next steps.",
+      "You can contact Mithratechnet through our contact page, call +91 9059120655  or email info@mithratechnet.com. Share your project requirements and our team can discuss the next steps.",
   },
 ];
 

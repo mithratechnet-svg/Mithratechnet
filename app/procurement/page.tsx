@@ -14,17 +14,25 @@ import {
   PackageCheck,
   ClipboardCheck,
   Truck,
-  Headset,
   ArrowRight,
   ArrowUpRight,
   CheckCircle2,
   Building2,
+  Settings,
+  Search,
+  Cpu,
+  HardDrive,
+  Laptop,
+  Layers3,
+  ShoppingCart,
+  BadgeCheck,
+  Warehouse,
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "IT & Network Equipment Procurement in Hyderabad | Mithratechnet",
+  title: "IT & Network Equipment Procurement in Hyderabad | Mithra TechNet",
   description:
-    "Explore IT and network equipment procurement assistance from Mithratechnet. Find suitable enterprise networking, servers, security, wireless and IT infrastructure hardware for your business.",
+    "Explore IT and network equipment procurement assistance from Mithra TechNet in Hyderabad. Identify enterprise switches, routers, servers, firewalls, wireless equipment and IT infrastructure hardware for your business.",
   keywords: [
     "IT hardware procurement Hyderabad",
     "network equipment procurement",
@@ -34,16 +42,18 @@ export const metadata: Metadata = {
     "network switch procurement",
     "firewall procurement",
     "IT equipment sourcing",
+    "enterprise IT hardware",
+    "business networking equipment",
   ],
   alternates: {
     canonical: "https://mithratechnet.com/procurement",
   },
   openGraph: {
-    title: "IT & Network Equipment Procurement | Mithratechnet",
+    title: "IT & Network Equipment Procurement | Mithra TechNet",
     description:
-      "IT infrastructure and enterprise network equipment procurement assistance for businesses.",
+      "IT infrastructure and enterprise network equipment procurement assistance for businesses in Hyderabad.",
     url: "https://mithratechnet.com/procurement",
-    siteName: "Mithratechnet",
+    siteName: "Mithra TechNet",
     type: "website",
     images: [
       {
@@ -62,56 +72,88 @@ const equipment = [
     title: "Network Switches",
     description:
       "Explore enterprise switching equipment for LAN infrastructure, office connectivity and network expansion.",
-    items: ["Managed switches", "Layer 2 and Layer 3 switches", "PoE switches"],
+    items: [
+      "Managed switches",
+      "Layer 2 and Layer 3 switches",
+      "PoE switches",
+    ],
   },
   {
     icon: Router,
     title: "Routers & Connectivity",
     description:
       "Identify suitable routing and WAN connectivity equipment for business network environments.",
-    items: ["Enterprise routers", "WAN connectivity devices", "Branch networking"],
+    items: [
+      "Enterprise routers",
+      "WAN connectivity devices",
+      "Branch networking",
+    ],
   },
   {
     icon: ShieldCheck,
     title: "Network Security Hardware",
     description:
       "Explore security appliances for business network protection and secure connectivity.",
-    items: ["Firewall appliances", "VPN gateways", "Network security devices"],
+    items: [
+      "Firewall appliances",
+      "VPN gateways",
+      "Network security devices",
+    ],
   },
   {
     icon: Server,
     title: "Servers & Infrastructure",
     description:
       "Plan server and infrastructure hardware requirements for business IT environments.",
-    items: ["Rack servers", "Tower servers", "Server infrastructure"],
+    items: [
+      "Rack servers",
+      "Tower servers",
+      "Server infrastructure",
+    ],
   },
   {
     icon: Wifi,
     title: "Wireless Equipment",
     description:
       "Find wireless networking equipment for offices, campuses and enterprise environments.",
-    items: ["Wireless access points", "Wi-Fi controllers", "Wireless accessories"],
+    items: [
+      "Wireless access points",
+      "Wi-Fi controllers",
+      "Wireless accessories",
+    ],
   },
   {
     icon: Database,
     title: "Storage & Data Center",
     description:
       "Explore infrastructure equipment requirements for storage and data center environments.",
-    items: ["Storage systems", "Rack infrastructure", "Data center accessories"],
+    items: [
+      "Storage systems",
+      "Rack infrastructure",
+      "Data center accessories",
+    ],
   },
   {
     icon: Monitor,
     title: "IT End-User Devices",
     description:
       "Plan business computing and end-user hardware requirements for workplace environments.",
-    items: ["Business desktops", "Business laptops", "Monitors and peripherals"],
+    items: [
+      "Business desktops",
+      "Business laptops",
+      "Monitors and peripherals",
+    ],
   },
   {
     icon: Cable,
     title: "Networking Accessories",
     description:
       "Identify networking accessories and connectivity components required for IT deployments.",
-    items: ["Network cables", "Patch panels", "Rack accessories"],
+    items: [
+      "Network cables",
+      "Patch panels",
+      "Rack accessories",
+    ],
   },
 ];
 
@@ -146,19 +188,47 @@ const procurementSteps = [
   },
 ];
 
+const procurementBenefits = [
+  {
+    icon: Settings,
+    title: "Technical Compatibility",
+    description:
+      "Evaluate equipment specifications against existing network and infrastructure requirements.",
+  },
+  {
+    icon: ShieldCheck,
+    title: "Security Requirements",
+    description:
+      "Consider network protection, access requirements and infrastructure security when selecting equipment.",
+  },
+  {
+    icon: Layers3,
+    title: "Future Scalability",
+    description:
+      "Consider expansion, additional users and growing infrastructure requirements.",
+  },
+  {
+    icon: BadgeCheck,
+    title: "Product Evaluation",
+    description:
+      "Review product specifications, available options and commercial requirements before procurement.",
+  },
+];
+
 const schema = {
   "@context": "https://schema.org",
   "@type": "Service",
   name: "IT & Network Equipment Procurement",
-  serviceType: "IT and network infrastructure equipment procurement assistance",
+  serviceType:
+    "IT and network infrastructure equipment procurement assistance",
   description:
     "Procurement assistance for enterprise networking, IT infrastructure, servers, security appliances and wireless equipment.",
   url: "https://mithratechnet.com/procurement",
   provider: {
     "@type": "Organization",
-    name: "Mithratechnet",
+    name: "Mithra TechNet",
     url: "https://mithratechnet.com",
-    telephone: "+91 9390627367",
+    telephone: "+91 9059120655 ",
     email: "info@mithratechnet.com",
   },
   areaServed: {
@@ -170,6 +240,7 @@ const schema = {
 export default function ProcurementPage() {
   return (
     <main className="min-h-screen overflow-hidden bg-white">
+      {/* STRUCTURED DATA */}
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
@@ -177,7 +248,7 @@ export default function ProcurementPage() {
         }}
       />
 
-      {/* Hero */}
+      {/* HERO - ONLY IMAGE ON THIS PAGE */}
       <section className="relative overflow-hidden bg-[#0B1D38] py-20 sm:py-24 lg:py-28">
         <div className="absolute -right-40 -top-40 h-96 w-96 rounded-full bg-blue-500/10 blur-3xl" />
         <div className="absolute -bottom-40 -left-40 h-96 w-96 rounded-full bg-orange-500/10 blur-3xl" />
@@ -219,18 +290,33 @@ export default function ProcurementPage() {
               </Link>
 
               <a
-                href="tel:+919390627367"
+                href="tel:+919059120655 "
                 className="inline-flex items-center gap-3 rounded-lg border border-white/30 px-6 py-4 text-sm font-bold text-white transition hover:bg-white hover:text-[#102B59]"
               >
                 Contact Our Team
                 <ArrowRight size={18} />
               </a>
             </div>
+
+            <div className="mt-9 flex flex-wrap gap-5 text-sm text-blue-100/80">
+              <span className="flex items-center gap-2">
+                <CheckCircle2 size={17} className="text-orange-400" />
+                Hardware Selection
+              </span>
+              <span className="flex items-center gap-2">
+                <CheckCircle2 size={17} className="text-orange-400" />
+                Technical Evaluation
+              </span>
+              <span className="flex items-center gap-2">
+                <CheckCircle2 size={17} className="text-orange-400" />
+                Procurement Support
+              </span>
+            </div>
           </div>
 
-          <div className="relative aspect-[4/3] overflow-hidden rounded-3xl border border-white/10 bg-white/5">
+          <div className="relative aspect-[4/3] overflow-hidden rounded-3xl border border-white/10 bg-white/5 shadow-2xl">
             <Image
-              src="/images/procurement-network-equipment.jpg"
+              src="/images/procurement-enterprise-infrastructure.png"
               alt="Enterprise network switches, routers and IT infrastructure equipment"
               fill
               priority
@@ -241,7 +327,7 @@ export default function ProcurementPage() {
         </div>
       </section>
 
-      {/* Introduction */}
+      {/* INTRODUCTION - ICON DESIGN */}
       <section className="py-20 sm:py-24">
         <div className="mx-auto grid max-w-7xl items-center gap-12 px-5 sm:px-8 lg:grid-cols-2 lg:gap-16 lg:px-10">
           <div>
@@ -262,7 +348,7 @@ export default function ProcurementPage() {
             </p>
 
             <p className="mt-4 leading-8 text-slate-600">
-              Mithratechnet provides IT and network procurement assistance
+              Mithra TechNet provides IT and network procurement assistance
               to help businesses identify suitable equipment options
               according to their requirements.
             </p>
@@ -276,19 +362,51 @@ export default function ProcurementPage() {
             </Link>
           </div>
 
-          <div className="relative aspect-[4/3] overflow-hidden rounded-3xl bg-slate-100">
-            <Image
-              src="/images/procurement-it-hardware.jpg"
-              alt="Business IT hardware and networking equipment"
-              fill
-              sizes="(max-width: 768px) 100vw, 50vw"
-              className="object-cover"
-            />
+          <div className="grid grid-cols-2 gap-4">
+            <div className="rounded-2xl border border-slate-200 bg-slate-50 p-6">
+              <Server size={32} className="text-[#F07813]" />
+              <h3 className="mt-5 font-bold text-[#102B59]">
+                Enterprise Hardware
+              </h3>
+              <p className="mt-2 text-sm leading-6 text-slate-500">
+                Servers and infrastructure equipment.
+              </p>
+            </div>
+
+            <div className="rounded-2xl border border-slate-200 bg-slate-50 p-6">
+              <Network size={32} className="text-[#F07813]" />
+              <h3 className="mt-5 font-bold text-[#102B59]">
+                Network Systems
+              </h3>
+              <p className="mt-2 text-sm leading-6 text-slate-500">
+                Switching, routing and connectivity.
+              </p>
+            </div>
+
+            <div className="rounded-2xl border border-slate-200 bg-slate-50 p-6">
+              <ShieldCheck size={32} className="text-[#F07813]" />
+              <h3 className="mt-5 font-bold text-[#102B59]">
+                Security Devices
+              </h3>
+              <p className="mt-2 text-sm leading-6 text-slate-500">
+                Firewall and network security hardware.
+              </p>
+            </div>
+
+            <div className="rounded-2xl border border-slate-200 bg-slate-50 p-6">
+              <Database size={32} className="text-[#F07813]" />
+              <h3 className="mt-5 font-bold text-[#102B59]">
+                Storage Systems
+              </h3>
+              <p className="mt-2 text-sm leading-6 text-slate-500">
+                Storage and data center infrastructure.
+              </p>
+            </div>
           </div>
         </div>
       </section>
 
-      {/* Equipment Categories */}
+      {/* EQUIPMENT CATEGORIES */}
       <section className="bg-[#F5F8FC] py-20 sm:py-24">
         <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
           <div className="mx-auto max-w-3xl text-center">
@@ -348,7 +466,7 @@ export default function ProcurementPage() {
         </div>
       </section>
 
-      {/* Procurement Process */}
+      {/* PROCUREMENT PROCESS */}
       <section className="py-20 sm:py-24">
         <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
           <div className="mx-auto max-w-3xl text-center">
@@ -399,92 +517,134 @@ export default function ProcurementPage() {
         </div>
       </section>
 
-      {/* Business Benefits */}
+      {/* PROCUREMENT CONSIDERATIONS - ICONS INSTEAD OF IMAGE */}
       <section className="bg-[#F5F8FC] py-20 sm:py-24">
-        <div className="mx-auto grid max-w-7xl items-center gap-12 px-5 sm:px-8 lg:grid-cols-2 lg:px-10">
-          <div className="relative aspect-[4/3] overflow-hidden rounded-3xl bg-slate-100">
-            <Image
-              src="/images/procurement-enterprise-infrastructure.jpg"
-              alt="Enterprise IT infrastructure equipment for business deployment"
-              fill
-              sizes="(max-width: 768px) 100vw, 50vw"
-              className="object-cover"
-            />
-          </div>
+        <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
+          <div className="grid gap-12 lg:grid-cols-[0.9fr_1.1fr] lg:items-center">
+            <div>
+              <span className="text-xs font-bold uppercase tracking-widest text-[#F07813]">
+                Procurement Considerations
+              </span>
 
-          <div>
-            <span className="text-xs font-bold uppercase tracking-widest text-[#F07813]">
-              Procurement Considerations
-            </span>
+              <h2 className="mt-4 text-3xl font-extrabold leading-tight text-[#102B59] sm:text-4xl">
+                Equipment Selection That Fits Your Infrastructure
+              </h2>
 
-            <h2 className="mt-4 text-3xl font-extrabold leading-tight text-[#102B59] sm:text-4xl">
-              Equipment Selection That Fits Your Infrastructure
-            </h2>
+              <p className="mt-5 leading-8 text-slate-600">
+                The right equipment selection starts with understanding
+                your existing infrastructure, technical requirements and
+                future business needs.
+              </p>
 
-            <p className="mt-5 leading-8 text-slate-600">
-              The right equipment selection starts with understanding
-              your existing infrastructure and technical requirements.
-            </p>
+              <Link
+                href="/contact"
+                className="mt-7 inline-flex items-center gap-2 font-bold text-[#F07813] hover:text-[#102B59]"
+              >
+                Discuss Your Equipment Requirements
+                <ArrowRight size={18} />
+              </Link>
+            </div>
 
-            <div className="mt-7 space-y-5">
-              {[
-                "Technical specifications and compatibility",
-                "Network capacity and performance requirements",
-                "Security and infrastructure requirements",
-                "Scalability and future expansion",
-                "Product availability and commercial evaluation",
-              ].map((item) => (
-                <div key={item} className="flex items-start gap-3">
-                  <CheckCircle2
-                    size={19}
-                    className="mt-0.5 shrink-0 text-[#F07813]"
-                  />
-                  <span className="text-sm font-semibold text-slate-700">
-                    {item}
-                  </span>
-                </div>
+            <div className="grid gap-5 sm:grid-cols-2">
+              {procurementBenefits.map((benefit) => (
+                <article
+                  key={benefit.title}
+                  className="rounded-2xl border border-slate-200 bg-white p-6 transition hover:border-orange-300 hover:shadow-md"
+                >
+                  <div className="mb-5 flex h-12 w-12 items-center justify-center rounded-xl bg-orange-50 text-[#F07813]">
+                    <benefit.icon size={25} />
+                  </div>
+
+                  <h3 className="font-bold text-[#102B59]">
+                    {benefit.title}
+                  </h3>
+
+                  <p className="mt-3 text-sm leading-7 text-slate-500">
+                    {benefit.description}
+                  </p>
+                </article>
               ))}
             </div>
           </div>
         </div>
       </section>
 
-      {/* Industries */}
+      {/* BUSINESS ENVIRONMENTS */}
       <section className="py-20">
         <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
           <div className="mx-auto max-w-3xl text-center">
-            <Building2
-              size={32}
-              className="mx-auto text-[#F07813]"
-            />
+            <Building2 size={34} className="mx-auto text-[#F07813]" />
 
             <h2 className="mt-4 text-3xl font-extrabold text-[#102B59] sm:text-4xl">
               Procurement Support for Business Environments
             </h2>
 
             <p className="mt-4 leading-8 text-slate-600">
-              IT and networking equipment requirements for different
-              types of business environments.
+              IT and networking equipment requirements can vary across
+              different business environments and operational needs.
             </p>
           </div>
 
-          <div className="mt-10 flex flex-wrap justify-center gap-3">
+          <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
             {[
-              "Corporate Offices",
-              "Manufacturing",
-              "Healthcare",
-              "Banking & Finance",
-              "Education",
-              "Retail",
-              "Hospitality",
-              "Logistics",
+              {
+                icon: Building2,
+                title: "Corporate Offices",
+                description: "Workplace networking and business IT hardware.",
+              },
+              {
+                icon: Warehouse,
+                title: "Manufacturing",
+                description: "Industrial connectivity and IT infrastructure.",
+              },
+              {
+                icon: Cpu,
+                title: "Healthcare",
+                description: "Network and computing infrastructure requirements.",
+              },
+              {
+                icon: Database,
+                title: "Banking & Finance",
+                description: "Connectivity and security equipment requirements.",
+              },
+              {
+                icon: Monitor,
+                title: "Education",
+                description: "Campus networking and computing equipment.",
+              },
+              {
+                icon: ShoppingCart,
+                title: "Retail",
+                description: "Business systems and workplace connectivity.",
+              },
+              {
+                icon: Laptop,
+                title: "Hospitality",
+                description: "Guest connectivity and business IT systems.",
+              },
+              {
+                icon: HardDrive,
+                title: "Logistics",
+                description: "IT hardware and network infrastructure planning.",
+              },
             ].map((industry) => (
-              <span
-                key={industry}
-                className="rounded-full border border-slate-200 bg-white px-5 py-3 text-sm font-semibold text-[#102B59]"
+              <div
+                key={industry.title}
+                className="flex gap-4 rounded-xl border border-slate-200 bg-white p-5 transition hover:border-orange-300 hover:shadow-md"
               >
-                {industry}
-              </span>
+                <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-blue-50 text-[#102B59]">
+                  <industry.icon size={23} />
+                </div>
+
+                <div>
+                  <h3 className="font-bold text-[#102B59]">
+                    {industry.title}
+                  </h3>
+                  <p className="mt-2 text-xs leading-6 text-slate-500">
+                    {industry.description}
+                  </p>
+                </div>
+              </div>
             ))}
           </div>
         </div>
@@ -502,7 +662,7 @@ export default function ProcurementPage() {
           </h2>
 
           <p className="mx-auto mt-5 max-w-2xl leading-8 text-blue-100/80">
-            Share your equipment requirements with Mithratechnet.
+            Share your equipment requirements with Mithra TechNet.
             Let's discuss suitable IT infrastructure and network
             equipment options for your business.
           </p>
@@ -517,12 +677,20 @@ export default function ProcurementPage() {
             </Link>
 
             <a
-              href="tel:+919390627367"
+              href="tel:+919059120655 "
               className="inline-flex items-center justify-center rounded-lg border border-white/30 px-7 py-4 text-sm font-bold text-white transition hover:bg-white hover:text-[#102B59]"
             >
-              Call +91 9390627367
+              Call +91 9059120655 
             </a>
           </div>
+
+          <a
+            href="mailto:info@mithratechnet.com"
+            className="mt-7 inline-flex items-center gap-2 text-sm text-slate-300 transition hover:text-orange-400"
+          >
+            <ArrowRight size={16} />
+            info@mithratechnet.com
+          </a>
         </div>
       </section>
     </main>

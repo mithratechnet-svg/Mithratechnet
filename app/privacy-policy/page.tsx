@@ -208,7 +208,7 @@ export default function PrivacyPolicyPage() {
 
                 <p>
                   <strong className="text-[#142F60]">Phone:</strong>{" "}
-                  +91 9390627367
+                  +91 9059120655 
                 </p>
 
                 <p>

@@ -1,3 +1,4 @@
+
 import Link from "next/link";
 import Image from "next/image";
 import {
@@ -6,18 +7,25 @@ import {
   MapPin,
   ArrowUpRight,
   MessageCircle,
+  Download,
+  FileText,
 } from "lucide-react";
 import { services } from "../data/services";
 
 const quickLinks = [
   { name: "Home", href: "/" },
   { name: "About Us", href: "/about" },
-  { name: "Solutions", href: "/solutions" },
   { name: "Industries", href: "/industries" },
   { name: "Procurement", href: "/procurement" },
   { name: "Support", href: "/support" },
+  { name: "Clients", href: "/clients" },
   { name: "Contact Us", href: "/contact" },
 ];
+
+const phoneNumber = "+919390627367";
+const displayPhone = "+91 9390627367";
+const companyProfile =
+  "/documents/Mithratechnet_Company_Profile.pdf";
 
 export default function Footer() {
   return (
@@ -67,10 +75,11 @@ export default function Footer() {
           <Link
             href="/"
             className="inline-block rounded-lg bg-white p-2"
+            aria-label="Mithra TechNet homepage"
           >
             <Image
               src="/images/mithratechnet-logo.png"
-              alt="Mithratechnet - IT Solutions and Cybersecurity"
+              alt="Mithra TechNet - IT Solutions and Cybersecurity"
               width={270}
               height={85}
               className="h-12 w-auto object-contain"
@@ -84,13 +93,25 @@ export default function Footer() {
           </p>
 
           <a
-            href="https://wa.me/919390627367"
+            href={`https://wa.me/${phoneNumber.replace("+", "")}`}
             target="_blank"
             rel="noopener noreferrer"
+            aria-label="Chat with Mithra TechNet on WhatsApp"
             className="mt-6 inline-flex items-center gap-2 rounded-md bg-[#25D366]/10 px-4 py-3 text-sm font-semibold text-[#25D366] transition hover:bg-[#25D366] hover:text-white"
           >
             <MessageCircle size={18} />
             Chat on WhatsApp
+          </a>
+
+          {/* COMPANY PROFILE */}
+          <a
+            href={companyProfile}
+            download
+            className="mt-3 flex w-fit items-center gap-2 rounded-md border border-white/20 px-4 py-3 text-sm font-semibold text-slate-200 transition hover:border-[#F07813] hover:text-[#F07813]"
+          >
+            <FileText size={17} />
+            Company Profile
+            <Download size={15} />
           </a>
         </div>
 
@@ -140,6 +161,14 @@ export default function Footer() {
               </li>
             ))}
           </ul>
+
+          <Link
+            href="/services"
+            className="mt-5 inline-flex items-center gap-2 text-sm font-bold text-[#F07813] transition hover:text-white"
+          >
+            View All Services
+            <ArrowUpRight size={16} />
+          </Link>
         </div>
 
         {/* CONTACT */}
@@ -152,7 +181,7 @@ export default function Footer() {
 
             {/* PHONE */}
             <a
-              href="tel:+919390627367"
+              href={`tel:${phoneNumber}`}
               className="group flex items-start gap-3"
             >
               <Phone
@@ -164,7 +193,7 @@ export default function Footer() {
                   Phone
                 </p>
                 <p className="text-sm font-semibold transition group-hover:text-[#F07813]">
-                  +91 9390627367
+                  {displayPhone}
                 </p>
               </div>
             </a>
@@ -217,7 +246,7 @@ export default function Footer() {
         <div className="mx-auto flex max-w-[1440px] flex-col items-center justify-between gap-4 px-5 py-6 text-center sm:px-8 md:flex-row lg:px-14">
 
           <p className="text-xs leading-6 text-slate-400">
-            © 2026 Mithratechnet.com. All Rights Reserved.
+            © {new Date().getFullYear()} Mithra TechNet. All Rights Reserved.
           </p>
 
           <div className="flex flex-wrap justify-center gap-5 text-xs text-slate-400">

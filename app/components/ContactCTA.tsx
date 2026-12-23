@@ -75,7 +75,7 @@ export default function ContactCTA() {
               </Link>
 
               <a
-                href="https://wa.me/919390627367"
+                href="https://wa.me/919059120655 "
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center justify-center gap-3 rounded-lg border border-white/25 px-7 py-4 text-sm font-bold text-white transition-all duration-300 hover:border-white hover:bg-white hover:text-[#102B59]"
@@ -103,7 +103,7 @@ export default function ContactCTA() {
 
             <div className="mt-8 space-y-5">
               <a
-                href="tel:+919390627367"
+                href="tel:+919059120655 "
                 className="group flex items-center gap-4 rounded-xl border border-white/10 bg-white/5 p-4 transition-colors hover:bg-white/10"
               >
                 <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg bg-white/10 text-[#F07813]">
@@ -115,7 +115,7 @@ export default function ContactCTA() {
                     Call Us
                   </p>
                   <p className="mt-1 text-sm font-bold text-white">
-                    +91 9390627367
+                    +91 9059120655 
                   </p>
                 </div>
 

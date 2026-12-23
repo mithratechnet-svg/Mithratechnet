@@ -13,7 +13,7 @@ const organizationSchema = {
   description:
     "Mithratechnet provides IT infrastructure consulting, network architecture, network security, cloud and hybrid networking, data center networking, and managed IT support.",
   email: "info@mithratechnet.com",
-  telephone: "+91 9390627367",
+  telephone: "+91 9059120655 ",
 
   address: {
     "@type": "PostalAddress",
@@ -42,7 +42,7 @@ const organizationSchema = {
 
   contactPoint: {
     "@type": "ContactPoint",
-    telephone: "+91 9390627367",
+    telephone: "+91 9059120655 ",
     email: "info@mithratechnet.com",
     contactType: "sales",
     availableLanguage: ["English"],

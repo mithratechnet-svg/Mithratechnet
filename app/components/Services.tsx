@@ -168,10 +168,10 @@ export default function Services() {
             </Link>
 
             <a
-              href="tel:+919390627367"
+              href="tel:+919059120655 "
               className="inline-flex items-center justify-center rounded-md border border-white/30 px-6 py-4 text-sm font-bold text-white transition hover:bg-white hover:text-[#102B59]"
             >
-              Call +91 9390627367
+              Call +91 9059120655 
             </a>
 
           </div>

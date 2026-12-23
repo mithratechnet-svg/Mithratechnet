@@ -124,7 +124,7 @@ const organizationSchema = {
     name: "Mithratechnet",
     url: "https://mithratechnet.com",
     email: "info@mithratechnet.com",
-    telephone: "+91 9390627367",
+    telephone: "+91 9059120655 ",
     description:
       "IT solutions and cybersecurity services including IT infrastructure consulting, network architecture, network security and managed IT support.",
     address: {
@@ -206,7 +206,7 @@ export default function AboutPage() {
           <div className="relative">
             <div className="relative aspect-[4/3] overflow-hidden rounded-3xl bg-slate-100">
               <Image
-                src="/images/about-it-infrastructure.jpg"
+                src="/images/about-it-infrastructure.png"
                 alt="Enterprise IT infrastructure and network equipment"
                 fill
                 priority
@@ -448,10 +448,10 @@ export default function AboutPage() {
               <ArrowUpRight size={18} />
             </Link>
             <a
-              href="tel:+919390627367"
+              href="tel:+919059120655 "
               className="inline-flex items-center justify-center rounded-lg border border-white/30 px-7 py-4 text-sm font-bold text-white transition hover:bg-white hover:text-[#102B59]"
             >
-              Call +91 9390627367
+              Call +91 9059120655 
             </a>
           </div>
         </div>

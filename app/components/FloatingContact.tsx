@@ -9,7 +9,7 @@ export default function FloatingContact() {
 
       {/* WhatsApp Button */}
       <a
-        href="https://wa.me/919390627367"
+        href="https://wa.me/919059120655 "
         target="_blank"
         rel="noopener noreferrer"
         aria-label="Chat with us on WhatsApp"
@@ -24,7 +24,7 @@ export default function FloatingContact() {
 
       {/* Call Button */}
       <a
-        href="tel:+919390627367"
+        href="tel:+919059120655 "
         aria-label="Call Mithratechnet"
         title="Call us"
         className="group flex h-14 w-14 items-center justify-center rounded-full bg-[#142F60] text-white shadow-xl transition-all duration-300 hover:scale-110 hover:bg-[#F07813]"

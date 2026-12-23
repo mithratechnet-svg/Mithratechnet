@@ -1,5 +1,6 @@
 import About from "./components/About";
 import Capabilities from "./components/Capabilities";
+import CompanyProfile from "./components/CompanyProfile";
 import ContactCTA from "./components/ContactCTA";
 import FAQ from "./components/FAQ";
 import Hero from "./components/Hero";
@@ -18,7 +19,7 @@ export default function Home() {
 
       {/* About Mithratechnet */}
       <About />
-
+    <CompanyProfile />
       {/* Our IT Services */}
       <Services />
 

@@ -4,6 +4,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import { useState } from "react";
+
 import {
   Menu,
   X,
@@ -23,6 +24,8 @@ import {
   Activity,
   Headset,
   ShoppingCart,
+  Download,
+  FileText,
 } from "lucide-react";
 
 import { services } from "../data/services";
@@ -30,13 +33,13 @@ import { services } from "../data/services";
 const links = [
   { name: "Home", href: "/" },
   { name: "About Us", href: "/about" },
-  { name: "Solutions", href: "/solutions" },
   { name: "Industries", href: "/industries" },
   { name: "Procurement", href: "/procurement" },
   { name: "Support", href: "/support" },
+  { name: "Clients", href: "/clients" },
+  { name: "Contact", href: "/contact" },
 ];
 
-// Relevant icons for all 12 services
 const serviceIcons = [
   Server,
   Network,
@@ -51,6 +54,11 @@ const serviceIcons = [
   Headset,
   ShoppingCart,
 ];
+
+const phoneNumber = "+919390627367";
+const displayPhone = "+91 9390627367";
+const companyProfile =
+  "/documents/Mithratechnet_Company_Profile.pdf";
 
 export default function Navbar() {
   const [mobileOpen, setMobileOpen] = useState(false);
@@ -67,13 +75,14 @@ export default function Navbar() {
       {/* TOP BAR */}
       <div className="hidden bg-[#102B59] text-white sm:block">
         <div className="mx-auto flex max-w-[1440px] items-center justify-between px-5 py-2.5 lg:px-10 xl:px-14">
+
           <div className="flex items-center gap-6 text-xs">
             <a
-              href="tel:+919390627367"
+              href={`tel:${phoneNumber}`}
               className="flex items-center gap-2 transition hover:text-[#F07813]"
             >
               <Phone size={14} />
-              +91 9390627367
+              {displayPhone}
             </a>
 
             <a
@@ -88,18 +97,27 @@ export default function Navbar() {
           <span className="text-xs text-slate-200">
             IT Infrastructure | Network Solutions | Cybersecurity
           </span>
+
         </div>
       </div>
 
       {/* MAIN NAVIGATION */}
-      <nav className="border-b border-slate-100 bg-white">
+      <nav
+        aria-label="Main navigation"
+        className="border-b border-slate-100 bg-white"
+      >
         <div className="mx-auto flex h-[76px] max-w-[1440px] items-center justify-between px-5 sm:px-7 lg:h-[88px] lg:px-10 xl:px-14">
 
           {/* LOGO */}
-          <Link href="/" onClick={closeMenu} className="shrink-0">
+          <Link
+            href="/"
+            onClick={closeMenu}
+            className="shrink-0"
+            aria-label="Mithra TechNet Home"
+          >
             <Image
               src="/images/mithratechnet-logo.png"
-              alt="Mithratechnet - IT Solutions and Cybersecurity"
+              alt="Mithra TechNet - IT Infrastructure and Network Solutions"
               width={300}
               height={90}
               priority
@@ -108,8 +126,9 @@ export default function Navbar() {
           </Link>
 
           {/* DESKTOP NAVIGATION */}
-          <div className="hidden items-center gap-5 xl:flex 2xl:gap-7">
+          <div className="hidden items-center gap-3 xl:flex 2xl:gap-5">
 
+            {/* HOME AND ABOUT */}
             {links.slice(0, 2).map((item) => (
               <Link
                 key={item.href}
@@ -120,15 +139,17 @@ export default function Navbar() {
               </Link>
             ))}
 
-            {/* DESKTOP SERVICES DROPDOWN */}
+            {/* SERVICES DROPDOWN */}
             <div
               className="relative py-7"
               onMouseEnter={() => setServiceOpen(true)}
               onMouseLeave={() => setServiceOpen(false)}
             >
               <button
-                onClick={() => setServiceOpen(!serviceOpen)}
+                type="button"
+                onClick={() => setServiceOpen((prev) => !prev)}
                 aria-expanded={serviceOpen}
+                aria-haspopup="true"
                 className="flex items-center gap-1.5 whitespace-nowrap text-[13px] font-semibold text-slate-700 transition hover:text-[#F07813] 2xl:text-sm"
               >
                 Services
@@ -165,12 +186,22 @@ export default function Navbar() {
                       );
                     })}
 
+                    <Link
+                      href="/services"
+                      onClick={closeMenu}
+                      className="flex items-center gap-2 rounded-lg px-3 py-3 text-sm font-bold text-[#F07813] transition hover:bg-orange-50"
+                    >
+                      View All Services
+                      <ArrowUpRight size={17} />
+                    </Link>
+
                   </div>
                 </div>
               )}
             </div>
 
-            {links.slice(2).map((item) => (
+            {/* OTHER NAVIGATION LINKS */}
+            {links.slice(2, -1).map((item) => (
               <Link
                 key={item.href}
                 href={item.href}
@@ -179,12 +210,32 @@ export default function Navbar() {
                 {item.name}
               </Link>
             ))}
+
+            {/* COMPANY PROFILE DOWNLOAD */}
+            <a
+              href={companyProfile}
+              download
+              className="flex items-center gap-1.5 whitespace-nowrap text-[13px] font-semibold text-slate-700 transition hover:text-[#F07813] 2xl:text-sm"
+            >
+              <FileText size={15} />
+              Company Profile
+              <Download size={13} />
+            </a>
+
+            {/* CONTACT */}
+            <Link
+              href="/contact"
+              className="whitespace-nowrap text-[13px] font-semibold text-slate-700 transition hover:text-[#F07813] 2xl:text-sm"
+            >
+              Contact
+            </Link>
+
           </div>
 
           {/* DESKTOP CTA */}
           <Link
             href="/contact"
-            className="hidden shrink-0 items-center gap-2 rounded-md bg-[#102B59] px-5 py-3 text-sm font-bold text-white transition hover:bg-[#F07813] xl:flex"
+            className="hidden shrink-0 items-center gap-2 rounded-md bg-[#102B59] px-4 py-3 text-sm font-bold text-white transition hover:bg-[#F07813] 2xl:px-5 xl:flex"
           >
             Talk to an Expert
             <ArrowUpRight size={17} />
@@ -192,12 +243,14 @@ export default function Navbar() {
 
           {/* MOBILE MENU BUTTON */}
           <button
+            type="button"
             onClick={() => {
-              setMobileOpen(!mobileOpen);
+              setMobileOpen((prev) => !prev);
               setServiceOpen(false);
             }}
             aria-label={mobileOpen ? "Close navigation" : "Open navigation"}
             aria-expanded={mobileOpen}
+            aria-controls="mobile-navigation"
             className="flex h-11 w-11 items-center justify-center rounded-lg border border-slate-200 text-[#102B59] transition hover:bg-slate-50 xl:hidden"
           >
             {mobileOpen ? <X size={25} /> : <Menu size={25} />}
@@ -208,19 +261,21 @@ export default function Navbar() {
 
       {/* MOBILE NAVIGATION */}
       {mobileOpen && (
-        <div className="max-h-[calc(100dvh-76px)] overflow-y-auto border-t border-slate-100 bg-white shadow-xl xl:hidden">
-
+        <div
+          id="mobile-navigation"
+          className="max-h-[calc(100dvh-76px)] overflow-y-auto border-t border-slate-100 bg-white shadow-xl xl:hidden"
+        >
           <div className="mx-auto max-w-2xl px-5 py-5 sm:px-8">
 
             {/* MOBILE CONTACT */}
             <div className="mb-5 grid grid-cols-1 gap-3 rounded-lg bg-[#102B59] p-4 text-white sm:grid-cols-2">
 
               <a
-                href="tel:+919390627367"
+                href={`tel:${phoneNumber}`}
                 className="flex items-center gap-2 text-xs transition hover:text-[#F07813]"
               >
                 <Phone size={16} className="text-[#F07813]" />
-                +91 9390627367
+                {displayPhone}
               </a>
 
               <a
@@ -235,7 +290,7 @@ export default function Navbar() {
 
             <div className="flex flex-col">
 
-              {/* MOBILE GENERAL LINKS */}
+              {/* HOME AND ABOUT */}
               {links.slice(0, 2).map((item) => (
                 <Link
                   key={item.href}
@@ -251,7 +306,8 @@ export default function Navbar() {
               <div className="border-b border-slate-100 py-4">
 
                 <button
-                  onClick={() => setServiceOpen(!serviceOpen)}
+                  type="button"
+                  onClick={() => setServiceOpen((prev) => !prev)}
                   aria-expanded={serviceOpen}
                   className="flex w-full items-center justify-between text-sm font-semibold text-[#102B59] transition hover:text-[#F07813]"
                 >
@@ -303,8 +359,8 @@ export default function Navbar() {
 
               </div>
 
-              {/* REMAINING MOBILE LINKS */}
-              {links.slice(2).map((item) => (
+              {/* OTHER LINKS */}
+              {links.slice(2, -1).map((item) => (
                 <Link
                   key={item.href}
                   href={item.href}
@@ -314,6 +370,27 @@ export default function Navbar() {
                   {item.name}
                 </Link>
               ))}
+
+              {/* COMPANY PROFILE DOWNLOAD */}
+              <a
+                href={companyProfile}
+                download
+                onClick={closeMenu}
+                className="flex items-center gap-2 border-b border-slate-100 py-4 text-sm font-semibold text-[#102B59] transition hover:text-[#F07813]"
+              >
+                <FileText size={17} />
+                Download Company Profile
+                <Download size={15} className="ml-auto" />
+              </a>
+
+              {/* CONTACT */}
+              <Link
+                href="/contact"
+                onClick={closeMenu}
+                className="border-b border-slate-100 py-4 text-sm font-semibold text-[#102B59] transition hover:text-[#F07813]"
+              >
+                Contact
+              </Link>
 
               {/* MOBILE CTA */}
               <Link
